@@ -131,11 +131,17 @@ ul { padding-left: 1.2em; }
 /* ---------- 5. Header & navigation ---------- */
 .site-header {
   position: sticky; top: 0; z-index: 100;
+  border-bottom: 1px solid transparent;
+  transition: border-color .3s, box-shadow .3s;
+}
+/* The frosted-glass background sits on a pseudo-element. Putting
+   backdrop-filter on the header itself would trap the fixed mobile
+   menu inside the header's box and hide it. */
+.site-header::before {
+  content: ""; position: absolute; inset: 0; z-index: -1;
   background: rgba(255, 255, 255, .92);
   backdrop-filter: saturate(160%) blur(12px);
   -webkit-backdrop-filter: saturate(160%) blur(12px);
-  border-bottom: 1px solid transparent;
-  transition: border-color .3s, box-shadow .3s;
 }
 .site-header.is-scrolled { border-color: var(--line); box-shadow: var(--shadow-sm); }
 .header-inner { display: flex; align-items: center; justify-content: space-between; height: var(--header-h); gap: 1rem; }
