@@ -21,7 +21,7 @@ window.HAPPYTEA_CONFIG = {
   /* Your live website address (no trailing slash).
      Also update the same address in sitemap.xml, robots.txt and the
      <link rel="canonical"> / og:url tags (see README → "Your domain"). */
-  siteUrl: "https://www.yourdomain.com",
+  siteUrl: "https://www.happytea.co.in",
 
   contact: {
     /* Phone exactly as it should be dialled, with country code, e.g. "+919876543210" */

@@ -96,9 +96,21 @@ If your domain is used for email (Google Workspace, Microsoft 365, GoDaddy email
    - **SRV** records, if any
 3. Also check **Domain Settings → DNSSEC**. If DNSSEC is **on** at GoDaddy, **turn it off** before changing nameservers. You can enable it again later through Cloudflare.
 
+> **happytea.co.in today (checked December 2026):** DNS is at GoDaddy (`ns09/ns10.domaincontrol.com`), and the domain **has GoDaddy email**. These records must exist in Cloudflare before you switch nameservers:
+>
+> | Type | Name | Value |
+> |---|---|---|
+> | MX | `@` | `mailstore1.secureserver.net` (keep GoDaddy's priority, usually 10) |
+> | MX | `@` | `smtp.secureserver.net` (usually priority 0) |
+> | TXT | `@` | `v=spf1 include:secureserver.net -all` |
+>
+> Also copy any `email`, `autodiscover`, `_domainconnect` or DKIM records you see in GoDaddy. Set all of them to **DNS only (grey cloud)**.
+>
+> The root currently points to GoDaddy-hosted addresses (`76.223.105.230`, `13.248.243.5`), and `www` is a CNAME to the root. This is a GoDaddy Website Builder site or parking page. **The new site will replace whatever is served there.** Delete those two A records and the `www` CNAME in Cloudflare (Step 8.4). If you pay for GoDaddy Website Builder, cancel it only after the new site is live.
+
 ### Step 8: Add your domain to Cloudflare
 1. In the Cloudflare dashboard, click **Add a domain** (or **Add site**).
-2. Enter your domain **without** `www`, for example `happytea.in`, and continue.
+2. Enter your domain **without** `www`, that is `happytea.co.in`, and continue.
 3. Choose the **Free** plan.
 4. Cloudflare scans your existing DNS records. **Compare its list with your GoDaddy screenshots:**
    - Every MX, TXT, CNAME and SRV record from GoDaddy should appear. Add any missing record manually with **Add record**.
@@ -117,15 +129,15 @@ If your domain is used for email (Google Workspace, Microsoft 365, GoDaddy email
 ### Step 10: Add the custom domain to your Pages project
 After Cloudflare shows the domain as **Active**:
 1. **Workers & Pages** → your `happytea` project → **Custom domains** → **Set up a custom domain**.
-2. Enter `www.yourdomain.com` → **Continue** → **Activate domain**. Cloudflare creates the DNS record for you.
-3. Repeat for the root domain `yourdomain.com`.
+2. Enter `www.happytea.co.in` → **Continue** → **Activate domain**. Cloudflare creates the DNS record for you.
+3. Repeat for the root domain `happytea.co.in`.
 4. Each domain shows **Active** once its certificate is issued, usually within a few minutes.
 
-**Redirect one version to the other** (recommended for SEO). This site uses `https://www.yourdomain.com` in its canonical tags.
-- Go to your domain in Cloudflare → **Rules → Redirect Rules** → **Create rule** → choose the template **"Redirect from root to WWW"** (or create a rule: hostname equals `yourdomain.com` → dynamic redirect to `concat("https://www.yourdomain.com", http.request.uri.path)`, status **301**, preserve query string).
-- If you prefer the version without `www`, do the opposite, and use that address in step 11 of the README.
+**Redirect one version to the other** (recommended for SEO). This site uses `https://www.happytea.co.in` in its canonical tags.
+- Go to your domain in Cloudflare → **Rules → Redirect Rules** → **Create rule** → choose the template **"Redirect from root to WWW"** (or create a rule: hostname equals `happytea.co.in` → dynamic redirect to `concat("https://www.happytea.co.in", http.request.uri.path)`, status **301**, preserve query string).
+- If you prefer the version without `www`, do the opposite and change the address in the code (README → "Your domain").
 
-Finally, **replace `https://www.yourdomain.com`** throughout the code with your real domain (README → "Your domain"), then commit the change.
+The code already uses `https://www.happytea.co.in` everywhere, so nothing else needs changing.
 
 ### Step 11: HTTPS and DNS checks
 1. Cloudflare → your domain → **SSL/TLS → Edge Certificates**:
@@ -136,9 +148,9 @@ Finally, **replace `https://www.yourdomain.com`** throughout the code with your 
 3. Optional: **DNS → Settings → DNSSEC → Enable**. If Cloudflare asks you to add a DS record at GoDaddy, do so (GoDaddy → Domain Settings → DNSSEC).
 4. **Check propagation:**
    - <https://www.whatsmydns.net>: enter your domain and choose **NS**. It should show the Cloudflare nameservers worldwide.
-   - Windows Command Prompt: `nslookup -type=ns yourdomain.com` lists the Cloudflare nameservers when the change is complete.
+   - Windows Command Prompt: `nslookup -type=ns happytea.co.in` lists the Cloudflare nameservers when the change is complete.
 5. **Final tests:**
-   - [ ] `http://yourdomain.com` and `http://www.yourdomain.com` both end up at `https://www.yourdomain.com` with the padlock icon.
+   - [ ] `http://happytea.co.in` and `http://www.happytea.co.in` both end up at `https://www.happytea.co.in` with the padlock icon.
    - [ ] **Send and receive an email** on your domain address to confirm email still works.
    - [ ] Submit each form once from the live domain.
 6. Submit your sitemap in **Google Search Console** (README → SEO checklist).

@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Replace https://www.yourdomain.com with your real domain (see README). -->
+<!-- Replace https://www.happytea.co.in with your real domain (see README). -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.yourdomain.com/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://www.yourdomain.com/menu</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.yourdomain.com/stores</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.yourdomain.com/order</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.yourdomain.com/franchise</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.yourdomain.com/about</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.yourdomain.com/contact</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.yourdomain.com/privacy</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://www.happytea.co.in/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://www.happytea.co.in/menu</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.happytea.co.in/stores</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.happytea.co.in/order</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.happytea.co.in/franchise</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.happytea.co.in/about</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.happytea.co.in/contact</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.happytea.co.in/privacy</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
 </urlset>

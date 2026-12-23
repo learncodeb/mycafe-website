@@ -79,7 +79,7 @@ Fill in the values between the quotes. Example:
 ```js
 phone: "+919876543210",
 phoneDisplay: "+91 98765 43210",
-email: "hello@yourdomain.com",
+email: "hello@happytea.co.in",
 whatsapp: "919876543210",
 ```
 These values appear in the footer of every page, on the contact page, in the WhatsApp button and in the form fallback messages.
@@ -135,7 +135,7 @@ Spam protection: each form has a hidden "honeypot" field. Web3Forms also offers 
 
 ## 7. Your domain
 
-Replace `https://www.yourdomain.com` with your real domain (for example `https://www.happytea.in`) in **every file**. In VS Code, use **Edit → Replace in Files** (`Ctrl+Shift+H`). This updates:
+The site is set up for **`https://www.happytea.co.in`** (registered at GoDaddy). The bare `happytea.co.in` should redirect to it (see DEPLOYMENT.md, Step 10). If the domain ever changes, replace `https://www.happytea.co.in` in **every file**. In VS Code, use **Edit → Replace in Files** (`Ctrl+Shift+H`). The address appears in:
 - `assets/js/config.js` (`siteUrl`)
 - the `canonical`, `og:url` and `og:image` tags and structured data in every `.html` page
 - `sitemap.xml` and `robots.txt`
@@ -149,7 +149,7 @@ Choose either the `www` or the non-`www` version and use it consistently. Redire
 ## 9. SEO checklist after launch
 
 - Each page already has a unique title, meta description, Open Graph tags, image alt text, a sitemap, robots.txt and structured data (Organization, Breadcrumbs, FAQ, and café locations for real outlets).
-- Add the site to **Google Search Console** (free) and submit `https://www.yourdomain.com/sitemap.xml`.
+- Add the site to **Google Search Console** (free) and submit `https://www.happytea.co.in/sitemap.xml`.
 - Create or claim a **Google Business Profile** for each outlet. This matters most for "café in Chennai" searches. Use the same name, address and phone as on the website.
 - Use real photos of your cafés and products when available, with descriptive file names and alt text.
 - Do not add claims (awards, "best in Chennai", sales figures) unless you can support them.
