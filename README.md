@@ -12,14 +12,13 @@ A fast, mobile-first static website built with plain **HTML5, CSS3 and JavaScrip
 
 | Page | File | What it does |
 |---|---|---|
-| Home | `index.html` | Hero, brand intro, featured products, ordering band, outlets, franchise and collaboration teasers |
+| Home | `index.html` | Hero, brand intro, featured products, signature dum tea and filter coffee, ordering band, outlets, franchise banner |
 | About Us | `about.html` | Story, vision and mission, brand philosophy, quality and service standards |
 | Menu | `menu.html` | Products with category filters and search, loaded from `assets/data/menu.js` |
 | Store Locations | `stores.html` | Store locator with search, city filter, Google Maps, directions, Swiggy and Zomato buttons |
 | Order Online | `order.html` | Swiggy and Zomato buttons for each outlet |
 | Franchise | `franchise.html` | Positioning, benefits, formats, process, FAQ, franchise enquiry form |
-| Collaborations | `collaborations.html` | Corporate, business, event, bulk and marketing partnerships, plus an enquiry form |
-| Contact Us | `contact.html` | Address, phone, email, WhatsApp, hours, map, social links, general enquiry form |
+| Contact Us | `contact.html` | Address, phone, email, WhatsApp, hours, map, social links, general enquiry form (including bulk, office and event orders) |
 | Privacy Policy | `privacy.html` | How form data is used. **Have it reviewed before launch.** |
 | 404 | `404.html` | Shown automatically by Cloudflare Pages when a page isn't found |
 
@@ -28,7 +27,7 @@ A fast, mobile-first static website built with plain **HTML5, CSS3 and JavaScrip
 ```
 website/
 ├── index.html, about.html, menu.html, stores.html, order.html,
-│   franchise.html, collaborations.html, contact.html, privacy.html, 404.html
+│   franchise.html, contact.html, privacy.html, 404.html
 ├── assets/
 │   ├── css/style.css          ← all styling (colours and fonts at the top)
 │   ├── js/config.js           ← ★ YOUR BUSINESS DETAILS (phone, email, WhatsApp, socials, form key)
@@ -43,6 +42,7 @@ website/
 ├── robots.txt, sitemap.xml    ← SEO
 ├── site.webmanifest
 ├── _headers                   ← Cloudflare Pages security and caching headers
+├── _redirects                 ← sends old addresses (e.g. /collaborations) to the right page
 ├── docs/DEPLOYMENT.md         ← step-by-step GitHub, Cloudflare and GoDaddy guide
 └── docs/CREDITS.md            ← photo licences
 ```
@@ -113,7 +113,7 @@ Commit the change to GitHub, either in the browser or with GitHub Desktop. Cloud
 
 ## 6. Activating the forms (free)
 
-There are three forms: franchise, collaborations and contact. They send enquiries to your email through **[Web3Forms](https://web3forms.com)**. Web3Forms has a free plan, needs no server and requires no account password. Check their site for the current free-plan monthly submission limit.
+There are two forms: franchise and contact. They send enquiries to your email through **[Web3Forms](https://web3forms.com)**. Web3Forms has a free plan, needs no server and requires no account password. Check their site for the current free-plan monthly submission limit.
 
 1. Go to <https://web3forms.com> and enter the email address that should receive enquiries.
 2. Web3Forms emails you an **Access Key**.

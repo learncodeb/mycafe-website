@@ -17,7 +17,6 @@ The photos are illustrative stock images and do not show actual Joy Brew outlets
 | banners/about | 1453614512568-c4024d13c247 |
 | banners/stores | 1554118811-1e0d58224f24 |
 | banners/franchise | 1556742049-0cfed4f6a45d |
-| banners/collaborations | 1600880292203-757bb62b4baf |
 | banners/contact | 1501339847302-ac426a4a7cbb |
 | about/brewing | 1442512595331-e89e73853f31 |
 | about/interior | 1521017432531-fbd92d768814 |
