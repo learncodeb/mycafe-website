@@ -64,7 +64,7 @@ The site never shows invented business information. Anything not yet supplied ap
 | 1 | Phone, email, WhatsApp, address, hours | `assets/js/config.js` → `contact` |
 | 2 | Instagram, Facebook and other social links | `assets/js/config.js` → `social` (empty ones stay hidden) |
 | 3 | Form access key | `assets/js/config.js` → `forms.accessKey` (see section 6) |
-| 4 | Real outlets: address, hours, phone, Swiggy and Zomato URLs | `assets/data/stores.js` (delete the two sample outlets) |
+| 4 | Outlets: Egmore and Washermanpet are filled in from Google Maps. Still missing: the Egmore phone number, the Washermanpet Swiggy link and both Zomato links | `assets/data/stores.js` |
 | 5 | Real menu: names, descriptions, **prices**, photos | `assets/data/menu.js` |
 | 6 | Brand history paragraph | `about.html`: search for `PLACEHOLDER` |
 | 7 | Your domain name | see section 7 |
@@ -101,6 +101,10 @@ Copy a block and fill in every field. Set `placeholder: false`.
 - **Swiggy or Zomato URL:** open your outlet's page on swiggy.com or zomato.com in a browser and copy the address bar URL. If you leave it empty, the button shows "coming soon".
 - **Google Maps:** set `mapsQuery` to your Google Business name plus area, such as `"Happy Tea Anna Nagar Chennai"`. Optionally, paste the outlet's **Share → Copy link** URL into `mapsUrl`.
 - Real outlets also get structured data automatically, which helps search engines.
+- **Photo and Google rating (optional):** put a 16:9 photo in `assets/images/stores/` and set `photo`. `googleRating` and `googleReviews` show the outlet's Google rating. Update them now and then.
+
+### Guest reviews: `assets/data/reviews.js`
+The homepage "What our guests say" section quotes public Google reviews **word for word**. Don't reword them. You can shorten one by marking the cut with "…". Add or swap quotes by copying a block.
 
 ### Changing text on a page
 Open the `.html` file, find the text and edit it. The header and footer are repeated in every page. If you change a menu link or footer text, use **Find in Files** (VS Code: `Ctrl+Shift+F`) to update all pages at once.

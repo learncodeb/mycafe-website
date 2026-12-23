@@ -25,9 +25,11 @@ window.HAPPYTEA_CONFIG = {
 
   contact: {
     /* Phone exactly as it should be dialled, with country code, e.g. "+919876543210" */
-    phone: "",
+    /* Currently the Washermanpet outlet's number (the one listed on Google).
+       Change it if you have a separate main/office number. */
+    phone: "+919884254446",
     /* Phone as it should be displayed, e.g. "+91 98765 43210" */
-    phoneDisplay: "",
+    phoneDisplay: "098842 54446",
     email: "",
     /* WhatsApp number: digits only, with country code, no "+" – e.g. "919876543210" */
     whatsapp: "",
@@ -35,7 +37,7 @@ window.HAPPYTEA_CONFIG = {
     /* Head-office / main business address (one line) */
     address: "",
     /* Opening hours text for the contact page, e.g. "Mon–Sun: 7:00 AM – 11:00 PM" */
-    hours: "",
+    hours: "Egmore: 7:00 AM – 10:00 PM · Washermanpet: 6:00 AM – 10:00 PM (all days)",
     /* What Google Maps should search for (used for the contact-page map) */
     mapsQuery: "Chennai, Tamil Nadu"
   },

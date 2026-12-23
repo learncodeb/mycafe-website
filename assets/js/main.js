@@ -4,6 +4,7 @@
    Business details → assets/js/config.js
    Menu             → assets/data/menu.js
    Outlets          → assets/data/stores.js
+   Guest reviews    → assets/data/reviews.js
    ===================================================================== */
 (function () {
   "use strict";
@@ -16,6 +17,7 @@
   var CONTACT = CONFIG.contact || {};
   var MENU = window.HAPPYTEA_MENU || { categories: [], items: [] };
   var STORES = window.HAPPYTEA_STORES || [];
+  var REVIEWS = window.HAPPYTEA_REVIEWS || [];
 
   /* ---------- helpers ---------- */
   function $(sel, ctx) { return (ctx || document).querySelector(sel); }
@@ -245,11 +247,25 @@
       ? '<a href="tel:' + esc(digits(s.phone)) + '">' + esc(s.phoneDisplay || s.phone) + "</a>"
       : '<span class="is-placeholder">[Phone number – to be added]</span>';
   }
+  function starRow(n) {
+    var out = "";
+    for (var i = 1; i <= 5; i++) out += '<span class="' + (i <= Math.round(n) ? "on" : "off") + '">★</span>';
+    return '<span class="stars" aria-hidden="true">' + out + "</span>";
+  }
+  function storeRating(s) {
+    if (!s.googleRating || !s.googleReviews) return "";
+    var link = safeUrl(s.mapsUrl) || mapsSearch(storeQuery(s));
+    return '<a class="store-rating" href="' + esc(link) + '" target="_blank" rel="noopener">' + starRow(s.googleRating) +
+      "<strong>" + esc(Number(s.googleRating).toFixed(1)) + "</strong> · " + esc(s.googleReviews) + " Google reviews" +
+      '<span class="visually-hidden"> for ' + esc(s.name) + " (opens Google Maps in a new tab)</span></a>";
+  }
   function storeCard(s, withMapButton) {
     var mapsLink = safeUrl(s.mapsUrl) || mapsSearch(storeQuery(s));
-    return '<article class="store-card reveal" data-store="' + esc(s.id) + '">' +
+    return '<article class="store-card reveal' + (s.photo ? " has-photo" : "") + '" data-store="' + esc(s.id) + '">' +
+      (s.photo ? '<img class="store-photo" src="' + esc(s.photo) + '" alt="' + esc(s.photoAlt || s.name) + '" width="740" height="416" loading="lazy">' : "") +
       "<h3>" + esc(s.name) + (s.placeholder ? ' <span class="badge">Sample – replace</span>' : "") + "</h3>" +
       '<p class="store-area">' + esc([s.area, s.city].filter(Boolean).join(", ")) + "</p>" +
+      storeRating(s) +
       '<ul class="store-meta">' +
         "<li>" + ICONS.pin + '<span' + (s.placeholder ? ' class="is-placeholder"' : "") + ">" + esc(s.address) + "</span></li>" +
         "<li>" + ICONS.phone + storePhone(s) + "</li>" +
@@ -344,6 +360,32 @@
   var storeTeaser = $("#store-teaser");
   if (storeTeaser) {
     storeTeaser.innerHTML = STORES.slice(0, 3).map(function (s) { return storeCard(s, false); }).join("");
+  }
+
+  /* ---------- guest reviews ---------- */
+  var reviewGrid = $("#review-grid");
+  if (reviewGrid) {
+    var storeById = {};
+    STORES.forEach(function (s) { storeById[s.id] = s; });
+    reviewGrid.innerHTML = REVIEWS.map(function (r) {
+      var s = storeById[r.store] || {};
+      var link = safeUrl(s.mapsUrl);
+      return '<figure class="review-card reveal">' +
+        (r.stars ? '<div class="review-stars">' + starRow(r.stars) + '<span class="visually-hidden">' + esc(r.stars) + " out of 5 stars</span></div>" : "") +
+        "<blockquote><p>“" + esc(r.text) + "”</p></blockquote>" +
+        "<figcaption><strong>" + esc(r.name || "Google reviewer") + "</strong>" +
+        "<span>" + (s.area ? esc(s.area) + " outlet · " : "") +
+        (link ? '<a href="' + esc(link) + '" target="_blank" rel="noopener">Google review<span class="visually-hidden"> (opens in a new tab)</span></a>' : "Google review") +
+        "</span></figcaption></figure>";
+    }).join("");
+    observeReveal(reviewGrid);
+
+    var ratingWrap = $("#rating-summary");
+    if (ratingWrap) {
+      ratingWrap.innerHTML = STORES.filter(function (s) { return s.googleRating; }).map(function (s) {
+        return '<li><span class="rating-outlet">' + esc(s.area) + "</span>" + storeRating(s) + "</li>";
+      }).join("");
+    }
   }
 
   /* ---------- forms ---------- */

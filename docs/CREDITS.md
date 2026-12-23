@@ -37,4 +37,15 @@ The photos are illustrative stock images and do not show actual Happy Tea outlet
 
 Source URL format: `https://images.unsplash.com/photo-<ID>`
 
+## Outlet photos and reviews
+
+| File | Source |
+|---|---|
+| stores/egmore.jpg | Cover photo of the Happy Tea Egmore listing on Google Maps, cropped to the signboard |
+| stores/washermanpet.jpg | Cover photo of the Happy Tea Washermanpet listing on Google Maps, cropped to the signboard and counter |
+
+These two photos show the real outlets. They were cropped so that no customers appear. **Before launch, confirm the photos were taken by Happy Tea** (owner uploads). If a customer took them, ask that person for permission or replace them with your own photos.
+
+The review quotes in `assets/data/reviews.js` are word-for-word excerpts from public Google reviews (checked December 2026). Each quote is credited to its reviewer and links back to the listing on Google.
+
 The logo mark, favicon and all icons are original artwork created for this site. Fonts (Playfair Display, Manrope) are served from Google Fonts under the SIL Open Font License.

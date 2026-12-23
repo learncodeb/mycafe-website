@@ -15,49 +15,57 @@
    • hours       – opening hours text, e.g. "7:00 AM – 11:00 PM, all days"
    • mapsQuery   – what Google Maps should search for (usually the
                    outlet's business name + area, or the full address)
-   • mapsUrl     – OPTIONAL: your outlet's Google Maps share link
-                   (Google Maps → your outlet → Share → Copy link)
+   • mapsUrl     – OPTIONAL: your outlet's Google Maps link
+   • photo       – OPTIONAL: outlet photo in assets/images/stores/
+   • photoAlt    – description of the photo for screen readers
+   • googleRating / googleReviews – OPTIONAL: the rating and review
+                   count shown on Google Maps. These change over time,
+                   so update them now and then (last checked: Dec 2026).
    • swiggy      – the outlet's real Swiggy page URL ("" if none yet)
    • zomato      – the outlet's real Zomato page URL ("" if none yet)
    • placeholder – true = sample entry, shown with a "Sample" badge.
-                   Set to false (or delete the line) for real outlets.
 
    Empty Swiggy/Zomato links are shown as "coming soon" (never as a
-   broken or fake link).
-
-   The two outlets below are SAMPLE PLACEHOLDERS ONLY. Replace them
-   with your real outlet details, or delete them.
+   broken or fake link). An empty phone is shown as "to be added".
    ===================================================================== */
 
 window.HAPPYTEA_STORES = [
   {
-    id: "outlet-1",
-    name: "Happy Tea – [Outlet name]",
-    area: "[Area]",
+    id: "egmore",
+    name: "Happy Tea – Egmore",
+    area: "Egmore",
     city: "Chennai",
-    address: "[Full address with PIN code – to be added]",
+    address: "102, Ethiraj Salai, Egmore, Chennai, Tamil Nadu 600008",
     phone: "",
     phoneDisplay: "",
-    hours: "[Opening hours – to be added]",
-    mapsQuery: "Chennai, Tamil Nadu",
-    mapsUrl: "",
-    swiggy: "",
+    hours: "7:00 AM – 10:00 PM, all days",
+    mapsQuery: "Happy Tea, 102 Ethiraj Salai, Egmore, Chennai 600008",
+    mapsUrl: "https://www.google.com/maps?cid=11583266776778729781",
+    photo: "assets/images/stores/egmore.jpg",
+    photoAlt: "The Happy Tea signboard at the Egmore outlet on Ethiraj Salai",
+    googleRating: 5.0,
+    googleReviews: 12,
+    swiggy: "https://www.swiggy.com/city/chennai/happy-tea-egmore-rest1453129",
     zomato: "",
-    placeholder: true
+    placeholder: false
   },
   {
-    id: "outlet-2",
-    name: "Happy Tea – [Outlet name]",
-    area: "[Area]",
+    id: "washermanpet",
+    name: "Happy Tea – Washermanpet",
+    area: "Washermanpet",
     city: "Chennai",
-    address: "[Full address with PIN code – to be added]",
-    phone: "",
-    phoneDisplay: "",
-    hours: "[Opening hours – to be added]",
-    mapsQuery: "Chennai, Tamil Nadu",
-    mapsUrl: "",
+    address: "25, Gollavar Agraharam Rd (opp. ICICI Bank), Kanniyappan Colony, Sanjeevarayanpet, Washermanpet, Chennai, Tamil Nadu 600021",
+    phone: "+919884254446",
+    phoneDisplay: "098842 54446",
+    hours: "6:00 AM – 10:00 PM, all days",
+    mapsQuery: "Happy Tea, 25 Gollavar Agraharam Rd, Washermanpet, Chennai 600021",
+    mapsUrl: "https://www.google.com/maps?cid=10105434818189944937",
+    photo: "assets/images/stores/washermanpet.jpg",
+    photoAlt: "The Happy Tea signboard and seating area at the Washermanpet outlet",
+    googleRating: 4.4,
+    googleReviews: 134,
     swiggy: "",
     zomato: "",
-    placeholder: true
+    placeholder: false
   }
 ];
