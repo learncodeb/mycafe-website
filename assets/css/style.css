@@ -282,7 +282,7 @@ body.nav-open { overflow: hidden; }
 @media (min-width: 1080px) { .cards-4 { grid-template-columns: repeat(4, 1fr); } }
 
 /* ---------- 9. Image frames ---------- */
-.frame { position: relative; }
+.frame { position: relative; isolation: isolate; }
 .frame img { border-radius: var(--radius-lg); box-shadow: var(--shadow); width: 100%; object-fit: cover; }
 .frame::before {
   content: ""; position: absolute; inset: 1.4rem -1.1rem -1.1rem 1.4rem; z-index: -1;

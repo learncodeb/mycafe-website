@@ -20,6 +20,7 @@ The photos are illustrative stock images and do not show actual Joy Brew outlets
 | about/brewing, products/pour-over | 1442512595331-e89e73853f31 |
 | about/interior | 1521017432531-fbd92d768814 |
 | about/cafe-garden | 1600093463592-8e36ae95ef56 |
+| about/hot-tea | 1571934811356-5cc061b6821f |
 | about/latte-pour, brand/og-image | 1541167760496-1628856ab772 |
 | products/espresso | 1497935586351-b67a49e012bf |
 | products/filter-coffee | 1497515114629-f71d768fd07c |
