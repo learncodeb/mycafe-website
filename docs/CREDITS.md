@@ -8,29 +8,33 @@ The photos are illustrative stock images and do not show actual Joy Brew outlets
 
 | File(s) | Unsplash photo ID |
 |---|---|
-| hero/hero-latte | 1534778101976-62847782c213 |
-| hero/hero-iced, products/iced-mocha | 1461023058943-07fcbe16d735 |
+| hero/hero-filter-coffee, products/filter-coffee | 1758387941825-a6ecaec9c14d |
+| hero/hero-dum-tea, products/dum-tea | 1792143663827-c77f1c1f2d71 |
+| about/tea-tray, banners/menu, brand/og-image | 1720875733075-fd8494df7908 |
+| about/dum-tea-pour | 1761483281417-778013dc0177 |
+| about/filter-coffee-davara | 1767631086964-75c934aa2400 |
+| banners/order | 1638204378637-2cdf85857f7b |
 | banners/about | 1453614512568-c4024d13c247 |
-| banners/menu | 1447933601403-0c6688de566e |
 | banners/stores | 1554118811-1e0d58224f24 |
-| banners/order | 1495474472287-4d71bcdd2085 |
 | banners/franchise | 1556742049-0cfed4f6a45d |
 | banners/collaborations | 1600880292203-757bb62b4baf |
 | banners/contact | 1501339847302-ac426a4a7cbb |
-| about/brewing, products/pour-over | 1442512595331-e89e73853f31 |
+| about/brewing | 1442512595331-e89e73853f31 |
 | about/interior | 1521017432531-fbd92d768814 |
 | about/cafe-garden | 1600093463592-8e36ae95ef56 |
-| about/hot-tea | 1571934811356-5cc061b6821f |
-| about/latte-pour, brand/og-image | 1541167760496-1628856ab772 |
+| products/masala-dum-tea | 1786161320176-96236ee66981 |
+| products/ginger-dum-tea | 1661499102718-aebb4886a0bc |
+| products/elaichi-dum-tea | 1583836632332-53825ce55a03 |
+| products/kulhad-dum-tea | 1630748662359-40a2105640c7 |
+| products/strong-filter-coffee | 1757918391899-1341f7b285fb |
+| products/jaggery-filter-coffee | 1696371269194-ab4ee0909ff7 |
+| products/iced-filter-coffee | 1785840807835-88797dbbe7c6 |
+| products/iced-mocha | 1461023058943-07fcbe16d735 |
 | products/espresso | 1497935586351-b67a49e012bf |
-| products/filter-coffee | 1497515114629-f71d768fd07c |
 | products/cappuccino | 1572442388796-11668a67e53d |
 | products/cafe-latte | 1509042239860-f550ce710b93 |
 | products/americano | 1514432324607-a09d9b4aefdd |
-| products/flat-white | 1507133750040-4a8f57021571 |
 | products/cookies-cream-shake | 1563805042-7684c019e1cb |
-| products/masala-chai | 1544787219-7f47ccb76574 |
-| products/herbal-tea | 1576092768241-dec231879fc3 |
 | products/lemon-iced-tea | 1556679343-c7306c1976bc |
 | products/iced-latte | 1517701604599-bb29b565090c |
 | products/cold-brew | 1559496417-e7f25cb247f3 |
@@ -41,7 +45,6 @@ The photos are illustrative stock images and do not show actual Joy Brew outlets
 | products/brownie | 1606313564200-e75d5e30476c |
 | products/chocolate-cake | 1578985545062-69928b1d9587 |
 | products/donuts | 1551024601-bec78aea704b |
-| products/pancakes | 1528207776546-365bb710ee93 |
 
 Source URL format: `https://images.unsplash.com/photo-<ID>`
 

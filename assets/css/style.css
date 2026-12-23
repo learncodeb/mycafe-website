@@ -295,6 +295,20 @@ body.nav-open { overflow: hidden; }
   border-radius: var(--radius); border: 8px solid var(--white); box-shadow: var(--shadow-lg);
 }
 
+/* Signature cards (Dum Tea & Filter Coffee) */
+.signature-grid { display: grid; gap: 1.75rem; }
+@media (min-width: 820px) { .signature-grid { grid-template-columns: 1fr 1fr; } }
+.signature-card {
+  background: var(--white); border-radius: var(--radius-lg); overflow: hidden;
+  box-shadow: var(--shadow); border: 1px solid var(--line); display: flex; flex-direction: column;
+  transition: transform .35s var(--ease), box-shadow .35s var(--ease);
+}
+.signature-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-lg); }
+.signature-card img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.signature-body { padding: 1.75rem 2rem 2rem; border-top: 4px solid var(--blue); flex: 1; display: flex; flex-direction: column; align-items: flex-start; }
+.signature-body h3 { font-size: 1.7rem; margin-bottom: .4rem; }
+.signature-body p { color: var(--muted); flex: 1; }
+
 /* ---------- 10. Products ---------- */
 .product-grid { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
 .product-card {
