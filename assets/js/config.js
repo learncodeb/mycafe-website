@@ -1,0 +1,62 @@
+/* =====================================================================
+   JOY BREW – SITE SETTINGS
+   ---------------------------------------------------------------------
+   This is the ONE place to enter your business details.
+   Every page reads these values automatically (header, footer,
+   contact page, WhatsApp button, forms).
+
+   Leave a value as "" (empty) until you have the real information.
+   Empty values are shown on the site as a clearly marked
+   "[ ... to be added ]" placeholder – nothing fake is displayed.
+   ===================================================================== */
+
+window.JOYBREW_CONFIG = {
+
+  brand: {
+    name: "Joy Brew",
+    tagline: "Sip Smile and Repeat",
+    city: "Chennai, Tamil Nadu, India"
+  },
+
+  /* Your live website address (no trailing slash).
+     Also update the same address in sitemap.xml, robots.txt and the
+     <link rel="canonical"> / og:url tags (see README → "Your domain"). */
+  siteUrl: "https://www.yourdomain.com",
+
+  contact: {
+    /* Phone exactly as it should be dialled, with country code, e.g. "+919876543210" */
+    phone: "",
+    /* Phone as it should be displayed, e.g. "+91 98765 43210" */
+    phoneDisplay: "",
+    email: "",
+    /* WhatsApp number: digits only, with country code, no "+" – e.g. "919876543210" */
+    whatsapp: "",
+    whatsappMessage: "Hello Joy Brew! I have a question.",
+    /* Head-office / main business address (one line) */
+    address: "",
+    /* Opening hours text for the contact page, e.g. "Mon–Sun: 7:00 AM – 11:00 PM" */
+    hours: "",
+    /* What Google Maps should search for (used for the contact-page map) */
+    mapsQuery: "Chennai, Tamil Nadu"
+  },
+
+  /* Full profile URLs. Leave empty to hide that icon. */
+  social: {
+    instagram: "",
+    facebook: "",
+    youtube: "",
+    linkedin: "",
+    x: ""
+  },
+
+  /* FORMS – see README → "Activating the forms".
+     1. Get a free access key at https://web3forms.com (enter the email
+        address that should receive enquiries).
+     2. Paste it below in place of the placeholder text.
+     Until a real key is added, forms will NOT pretend to submit – they
+     show visitors a message pointing them to phone/email/WhatsApp. */
+  forms: {
+    endpoint: "https://api.web3forms.com/submit",
+    accessKey: "YOUR_WEB3FORMS_ACCESS_KEY"
+  }
+};

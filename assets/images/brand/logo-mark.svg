@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Joy Brew logo mark">
+  <circle cx="32" cy="32" r="32" fill="#123D70"/>
+  <path d="M27 22c-2.5-3 2.5-5 0-8M34 22c-2.5-3 2.5-5 0-8" fill="none" stroke="#9CC3E6" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M17 27h28v7a14 14 0 0 1-14 14 14 14 0 0 1-14-14z" fill="#FFFFFF"/>
+  <path d="M45 30h2.5a5.5 5.5 0 0 1 0 11H43" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  <path d="M24 34.5q7 6 14 0" fill="none" stroke="#2169A7" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M15 51.5h32" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+</svg>
