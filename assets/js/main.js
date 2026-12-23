@@ -1,5 +1,5 @@
 /* =====================================================================
-   JOY BREW – MAIN SCRIPT
+   HAPPY TEA – MAIN SCRIPT
    You normally do NOT need to edit this file.
    Business details → assets/js/config.js
    Menu             → assets/data/menu.js
@@ -12,10 +12,10 @@
   doc.classList.remove("no-js");
   doc.classList.add("js");
 
-  var CONFIG = window.JOYBREW_CONFIG || {};
+  var CONFIG = window.HAPPYTEA_CONFIG || {};
   var CONTACT = CONFIG.contact || {};
-  var MENU = window.JOYBREW_MENU || { categories: [], items: [] };
-  var STORES = window.JOYBREW_STORES || [];
+  var MENU = window.HAPPYTEA_MENU || { categories: [], items: [] };
+  var STORES = window.HAPPYTEA_STORES || [];
 
   /* ---------- helpers ---------- */
   function $(sel, ctx) { return (ctx || document).querySelector(sel); }
@@ -142,7 +142,7 @@
     Object.keys(SOCIAL_ICONS).forEach(function (k) {
       var url = safeUrl(social[k]);
       if (!url) return;
-      html += '<li><a href="' + esc(url) + '" target="_blank" rel="noopener" aria-label="Joy Brew on ' + SOCIAL_ICONS[k].label + '">' + SOCIAL_ICONS[k].svg + "</a></li>";
+      html += '<li><a href="' + esc(url) + '" target="_blank" rel="noopener" aria-label="Happy Tea on ' + SOCIAL_ICONS[k].label + '">' + SOCIAL_ICONS[k].svg + "</a></li>";
     });
     if (html) { list.innerHTML = html; }
     else { list.outerHTML = '<p class="social-empty">[Social media links – to be added]</p>'; }
@@ -154,7 +154,7 @@
     wa.className = "whatsapp-float is-visible";
     wa.href = whatsappUrl(CONTACT.whatsapp, CONTACT.whatsappMessage);
     wa.target = "_blank"; wa.rel = "noopener";
-    wa.setAttribute("aria-label", "Chat with Joy Brew on WhatsApp");
+    wa.setAttribute("aria-label", "Chat with Happy Tea on WhatsApp");
     wa.innerHTML = ICONS.whatsapp;
     document.body.appendChild(wa);
   }
@@ -319,7 +319,7 @@
             "name": s.name,
             "address": { "@type": "PostalAddress", "streetAddress": s.address, "addressLocality": s.city, "addressRegion": "Tamil Nadu", "addressCountry": "IN" },
             "servesCuisine": ["Coffee", "Tea", "Snacks"],
-            "brand": { "@type": "Brand", "name": "Joy Brew" }
+            "brand": { "@type": "Brand", "name": "Happy Tea" }
           };
           if (s.phone) o.telephone = s.phone;
           if (safeUrl(s.mapsUrl)) o.hasMap = s.mapsUrl;
@@ -382,8 +382,8 @@
       if (data.botcheck) return; // spam bot filled the hidden field
       delete data.botcheck;
       data.access_key = CONFIG.forms.accessKey;
-      data.subject = form.getAttribute("data-subject") || "New enquiry – Joy Brew website";
-      data.from_name = "Joy Brew Website";
+      data.subject = form.getAttribute("data-subject") || "New enquiry – Happy Tea website";
+      data.from_name = "Happy Tea Website";
       if (data.email) data.replyto = data.email;
 
       submit.classList.add("is-loading");

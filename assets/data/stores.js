@@ -1,5 +1,5 @@
 /* =====================================================================
-   JOY BREW – OUTLETS / STORE LOCATIONS
+   HAPPY TEA – OUTLETS / STORE LOCATIONS
    ---------------------------------------------------------------------
    Used by the Store Locations page, the Order Online page and the
    homepage. Add one { ... } block per outlet.
@@ -29,10 +29,10 @@
    with your real outlet details, or delete them.
    ===================================================================== */
 
-window.JOYBREW_STORES = [
+window.HAPPYTEA_STORES = [
   {
     id: "outlet-1",
-    name: "Joy Brew – [Outlet name]",
+    name: "Happy Tea – [Outlet name]",
     area: "[Area]",
     city: "Chennai",
     address: "[Full address with PIN code – to be added]",
@@ -47,7 +47,7 @@ window.JOYBREW_STORES = [
   },
   {
     id: "outlet-2",
-    name: "Joy Brew – [Outlet name]",
+    name: "Happy Tea – [Outlet name]",
     area: "[Area]",
     city: "Chennai",
     address: "[Full address with PIN code – to be added]",

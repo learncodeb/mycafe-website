@@ -1,5 +1,5 @@
 /* =====================================================================
-   JOY BREW – MENU
+   HAPPY TEA – MENU
    ---------------------------------------------------------------------
    HOW TO EDIT
    • To add a product: copy one { ... } block inside "items", paste it,
@@ -13,13 +13,13 @@
    • featured  – true shows the item in "Featured favourites" on the
                  homepage (the first 6 featured items are shown).
 
-   Joy Brew's signatures are DUM TEA and FILTER COFFEE – they are listed
+   Happy Tea's signatures are DUM TEA and FILTER COFFEE – they are listed
    first. Photos are stock photographs for illustration – replace them
    with photos of your own products when available.
    Prices are intentionally left as null until you add real prices.
    ===================================================================== */
 
-window.JOYBREW_MENU = {
+window.HAPPYTEA_MENU = {
 
   categories: [
     { id: "dumtea",    name: "Dum Tea" },

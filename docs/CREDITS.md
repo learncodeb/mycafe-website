@@ -4,7 +4,7 @@ All photographs in `assets/images/` (except the `brand/` SVG files) were downloa
 
 The licence allows free use, including commercial use, without permission or attribution. It does not allow selling the photos unaltered or building a competing image service. Photos showing recognisable people are used only as general atmosphere and do not imply endorsement.
 
-The photos are illustrative stock images and do not show actual Joy Brew outlets or products. Replace them with your own photography when it is available.
+The photos are illustrative stock images and do not show actual Happy Tea outlets or products. Replace them with your own photography when it is available.
 
 | File(s) | Unsplash photo ID |
 |---|---|

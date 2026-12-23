@@ -1,5 +1,5 @@
 /* =====================================================================
-   JOY BREW – SITE SETTINGS
+   HAPPY TEA – SITE SETTINGS
    ---------------------------------------------------------------------
    This is the ONE place to enter your business details.
    Every page reads these values automatically (header, footer,
@@ -10,10 +10,10 @@
    "[ ... to be added ]" placeholder – nothing fake is displayed.
    ===================================================================== */
 
-window.JOYBREW_CONFIG = {
+window.HAPPYTEA_CONFIG = {
 
   brand: {
-    name: "Joy Brew",
+    name: "Happy Tea",
     tagline: "Sip Smile and Repeat",
     city: "Chennai, Tamil Nadu, India"
   },
@@ -31,7 +31,7 @@ window.JOYBREW_CONFIG = {
     email: "",
     /* WhatsApp number: digits only, with country code, no "+" – e.g. "919876543210" */
     whatsapp: "",
-    whatsappMessage: "Hello Joy Brew! I have a question.",
+    whatsappMessage: "Hello Happy Tea! I have a question.",
     /* Head-office / main business address (one line) */
     address: "",
     /* Opening hours text for the contact page, e.g. "Mon–Sun: 7:00 AM – 11:00 PM" */

@@ -1,6 +1,6 @@
-# Joy Brew – Website
+# Happy Tea – Website
 
-**Sip Smile and Repeat** · Café website for Joy Brew, Chennai.
+**Sip Smile and Repeat** · Café website for Happy Tea, Chennai.
 
 A fast, mobile-first static website built with plain **HTML5, CSS3 and JavaScript**: no frameworks and no build step. It is hosted free on **Cloudflare Pages** and deployed automatically from **GitHub**.
 
@@ -99,7 +99,7 @@ Copy an existing block, paste it below, and edit it:
 ### Adding an outlet: `assets/data/stores.js`
 Copy a block and fill in every field. Set `placeholder: false`.
 - **Swiggy or Zomato URL:** open your outlet's page on swiggy.com or zomato.com in a browser and copy the address bar URL. If you leave it empty, the button shows "coming soon".
-- **Google Maps:** set `mapsQuery` to your Google Business name plus area, such as `"Joy Brew Anna Nagar Chennai"`. Optionally, paste the outlet's **Share → Copy link** URL into `mapsUrl`.
+- **Google Maps:** set `mapsQuery` to your Google Business name plus area, such as `"Happy Tea Anna Nagar Chennai"`. Optionally, paste the outlet's **Share → Copy link** URL into `mapsUrl`.
 - Real outlets also get structured data automatically, which helps search engines.
 
 ### Changing text on a page
@@ -131,7 +131,7 @@ Spam protection: each form has a hidden "honeypot" field. Web3Forms also offers 
 
 ## 7. Your domain
 
-Replace `https://www.yourdomain.com` with your real domain (for example `https://www.joybrew.in`) in **every file**. In VS Code, use **Edit → Replace in Files** (`Ctrl+Shift+H`). This updates:
+Replace `https://www.yourdomain.com` with your real domain (for example `https://www.happytea.in`) in **every file**. In VS Code, use **Edit → Replace in Files** (`Ctrl+Shift+H`). This updates:
 - `assets/js/config.js` (`siteUrl`)
 - the `canonical`, `og:url` and `og:image` tags and structured data in every `.html` page
 - `sitemap.xml` and `robots.txt`
@@ -140,7 +140,7 @@ Choose either the `www` or the non-`www` version and use it consistently. Redire
 
 ## 8. Logo
 
-`assets/images/brand/logo-mark.svg` is an original placeholder mark (a cup with a smile). If you have an official logo, save it as `logo-mark.svg` (or `.png`), square, in the same folder, and update `favicon.svg` too. The text "Joy Brew / Sip Smile and Repeat" next to the logo is in the header of each page.
+`assets/images/brand/logo-mark.svg` is an original placeholder mark (a cup with a smile). If you have an official logo, save it as `logo-mark.svg` (or `.png`), square, in the same folder, and update `favicon.svg` too. The text "Happy Tea / Sip Smile and Repeat" next to the logo is in the header of each page.
 
 ## 9. SEO checklist after launch
 

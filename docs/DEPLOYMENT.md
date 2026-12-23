@@ -1,4 +1,4 @@
-# Deploying Joy Brew: GitHub → Cloudflare Pages → your GoDaddy domain
+# Deploying Happy Tea: GitHub → Cloudflare Pages → your GoDaddy domain
 
 This guide takes you from the files on your computer to a live, HTTPS-secured website on your own domain. Every service used here is free. You keep your domain registered at GoDaddy; only its DNS moves to Cloudflare.
 
@@ -12,13 +12,13 @@ This guide takes you from the files on your computer to a live, HTTPS-secured we
 
 ### Step 1: Create a GitHub account
 1. Go to <https://github.com/signup>.
-2. Enter your email, a strong password and a username (for example `joybrew`).
+2. Enter your email, a strong password and a username (for example `happytea`).
 3. Verify your email address using the code GitHub sends you.
 4. Recommended: turn on **two-factor authentication** (profile picture → **Settings → Password and authentication**).
 
 ### Step 2: Create a repository
 1. Click **+** (top right) → **New repository**.
-2. **Repository name:** `joybrew-website`
+2. **Repository name:** `happytea-website`
 3. **Visibility:** **Public**, as requested. Private also works with Cloudflare Pages if you'd rather not share the source code.
 4. Leave "Add a README" **unticked**, because the project already has one.
 5. Click **Create repository**.
@@ -49,15 +49,15 @@ This guide takes you from the files on your computer to a live, HTTPS-secured we
 1. Create a free account at <https://dash.cloudflare.com/sign-up> and verify your email.
 2. In the Cloudflare dashboard, open **Workers & Pages** from the left menu.
 3. Click **Create** (or **Create application**), then choose the **Pages** tab or option, then **Connect to Git** (sometimes labelled **Import an existing Git repository**).
-4. Click **Connect GitHub**. A GitHub window opens: choose **Only select repositories** → `joybrew-website` → **Install & Authorize**.
-5. Back in Cloudflare, select `joybrew-website` and click **Begin setup**.
+4. Click **Connect GitHub**. A GitHub window opens: choose **Only select repositories** → `happytea-website` → **Install & Authorize**.
+5. Back in Cloudflare, select `happytea-website` and click **Begin setup**.
 
 ### Step 5: Build settings
 This site has **no build step**, so the settings are simple:
 
 | Setting | Value |
 |---|---|
-| Project name | `joybrew` (this becomes `joybrew.pages.dev`) |
+| Project name | `happytea` (this becomes `happytea.pages.dev`) |
 | Production branch | `main` |
 | Framework preset | **None** |
 | Build command | *leave empty* |
@@ -71,7 +71,7 @@ Click **Save and Deploy**. The first deployment takes about a minute. When it sh
 From now on, **every change committed to the `main` branch on GitHub is deployed automatically.**
 
 ### Step 7: Test the free Pages URL
-Open `https://joybrew.pages.dev`, or the address Cloudflare shows you. Check:
+Open `https://happytea.pages.dev`, or the address Cloudflare shows you. Check:
 - [ ] Every page in the menu opens, on both phone and computer.
 - [ ] The mobile menu (☰) opens and closes.
 - [ ] The menu filters and search work.
@@ -98,7 +98,7 @@ If your domain is used for email (Google Workspace, Microsoft 365, GoDaddy email
 
 ### Step 8: Add your domain to Cloudflare
 1. In the Cloudflare dashboard, click **Add a domain** (or **Add site**).
-2. Enter your domain **without** `www`, for example `joybrew.in`, and continue.
+2. Enter your domain **without** `www`, for example `happytea.in`, and continue.
 3. Choose the **Free** plan.
 4. Cloudflare scans your existing DNS records. **Compare its list with your GoDaddy screenshots:**
    - Every MX, TXT, CNAME and SRV record from GoDaddy should appear. Add any missing record manually with **Add record**.
@@ -116,7 +116,7 @@ If your domain is used for email (Google Workspace, Microsoft 365, GoDaddy email
 
 ### Step 10: Add the custom domain to your Pages project
 After Cloudflare shows the domain as **Active**:
-1. **Workers & Pages** → your `joybrew` project → **Custom domains** → **Set up a custom domain**.
+1. **Workers & Pages** → your `happytea` project → **Custom domains** → **Set up a custom domain**.
 2. Enter `www.yourdomain.com` → **Continue** → **Activate domain**. Cloudflare creates the DNS record for you.
 3. Repeat for the root domain `yourdomain.com`.
 4. Each domain shows **Active** once its certificate is issued, usually within a few minutes.
@@ -147,7 +147,7 @@ Finally, **replace `https://www.yourdomain.com`** throughout the code with your 
 
 ## Updating the website later
 1. Edit the file, either on GitHub (open the file → ✏️ pencil icon → edit → **Commit changes**) or on your computer followed by commit and push in GitHub Desktop.
-2. Cloudflare redeploys automatically. Watch progress in **Workers & Pages → joybrew → Deployments**.
+2. Cloudflare redeploys automatically. Watch progress in **Workers & Pages → happytea → Deployments**.
 3. If a change ever breaks something, open **Deployments**, find the previous working deployment, and choose **Rollback**.
 
 ## Troubleshooting
