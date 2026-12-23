@@ -69,7 +69,7 @@ The site never shows invented business information. Anything not yet supplied ap
 | 6 | Brand history paragraph | `about.html`: search for `PLACEHOLDER` |
 | 7 | Your domain name | see section 7 |
 | 8 | Privacy policy date and legal review | `privacy.html` |
-| 9 | Review the franchise benefits and FAQ answers so they match your real terms | `franchise.html` |
+| 9 | Franchise (FICO, revenue sharing): fill in the amber **investment, space, revenue share % and agreement term** in "FICO partnership essentials", update the proof-strip figures now and then, and check the FAQ answers match your agreement | `franchise.html`; FAQ text is in two places: the visible FAQ and the `FAQPage` script in `<head>` |
 | 10 | Your real logo, if you have one | see section 8 |
 
 ## 5. Everyday edits

@@ -383,6 +383,57 @@ body.nav-open { overflow: hidden; }
 .store-rating:hover strong, .store-rating:focus-visible strong { color: var(--blue); }
 .store-rating:hover, .store-rating:focus-visible { text-decoration: underline; }
 
+/* Franchise: proof strip, FICO model, key figures */
+.page-banner .btn-row { justify-content: center; }
+.stat-strip { background: var(--navy); color: var(--white); padding: 1.75rem 0; }
+.stat-strip ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.25rem; grid-template-columns: repeat(2, 1fr); text-align: center; }
+@media (min-width: 900px) { .stat-strip ul { grid-template-columns: repeat(4, 1fr); } }
+.stat-strip strong { display: block; font-family: var(--font-display); font-size: clamp(1.5rem, 3vw, 2.1rem); line-height: 1.2; }
+.stat-strip span { font-size: .85rem; color: rgba(255,255,255,.8); }
+.fico-grid { display: grid; gap: 1.5rem; max-width: 1000px; margin: 0 auto; }
+@media (min-width: 800px) { .fico-grid { grid-template-columns: 1fr 1fr; } }
+.fico-card {
+  position: relative; padding: 2rem 1.75rem 1rem; border-radius: var(--radius);
+  background: var(--white); border: 1px solid var(--line); box-shadow: var(--shadow-sm);
+}
+.fico-card--brand { background: linear-gradient(135deg, var(--navy), var(--blue)); border-color: transparent; color: var(--white); }
+.fico-card--brand h3 { color: var(--white); }
+.fico-card--brand .check-list li::before {
+  background: rgba(255,255,255,.18) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23FFFFFF' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center / 70% no-repeat;
+}
+.fico-tag {
+  display: inline-block; margin-bottom: .8rem; padding: .35rem .75rem; border-radius: 999px;
+  font: 800 .7rem/1 var(--font-body); letter-spacing: .12em; text-transform: uppercase;
+  background: var(--light-blue); color: var(--navy);
+}
+.revenue-callout {
+  max-width: 1000px; margin: 2rem auto 0; padding: clamp(1.75rem, 4vw, 2.5rem); border-radius: var(--radius-lg);
+  background: var(--white); border: 2px solid var(--blue); box-shadow: var(--shadow);
+  display: grid; gap: 1.75rem; align-items: center;
+}
+@media (min-width: 900px) { .revenue-callout { grid-template-columns: 1.15fr 1fr; } }
+.revenue-callout h3 { font-size: clamp(1.35rem, 2.5vw, 1.7rem); margin-bottom: .5rem; }
+.revenue-callout p { color: var(--muted); margin: 0; }
+.revenue-flow { list-style: none; margin: 0; padding: 0; display: grid; gap: .75rem; counter-reset: rf; }
+.revenue-flow li {
+  counter-increment: rf; position: relative; display: grid; gap: .1rem;
+  padding: .85rem 1rem .85rem 3.4rem; border-radius: var(--radius); background: var(--light-blue);
+}
+.revenue-flow li::before {
+  content: counter(rf); position: absolute; left: 1rem; top: 50%; translate: 0 -50%;
+  width: 1.8rem; height: 1.8rem; border-radius: 50%; display: grid; place-items: center;
+  background: var(--navy); color: var(--white); font-weight: 800; font-size: .85rem;
+}
+.revenue-flow li:last-child { background: linear-gradient(135deg, var(--navy), var(--blue)); color: var(--white); }
+.revenue-flow li:last-child::before { background: var(--white); color: var(--navy); }
+.revenue-flow li:last-child span { color: rgba(255,255,255,.85); }
+.revenue-flow strong { color: inherit; }
+.revenue-flow span { font-size: .88rem; color: var(--muted); }
+.key-figures { margin: 0 auto; max-width: 1000px; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); }
+.key-figures div { background: var(--white); border-radius: var(--radius); padding: 1.25rem 1.4rem; box-shadow: var(--shadow-sm); }
+.key-figures dt { font-size: .75rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--blue); margin-bottom: .35rem; }
+.key-figures dd { margin: 0; font-family: var(--font-display); font-size: 1.2rem; color: var(--navy); }
+
 /* Photo gallery */
 .photo-grid { display: grid; gap: 1rem; grid-template-columns: repeat(2, 1fr); }
 @media (min-width: 900px) { .photo-grid { grid-template-columns: repeat(3, 1fr); gap: 1.5rem; } }
