@@ -1,16 +1,16 @@
 # Image credits
 
-All photographs in `assets/images/` (except the `brand/` SVG files) were downloaded from **Unsplash** and are used under the **Unsplash License**: <https://unsplash.com/license>.
+The photographs in the first table below were downloaded from **Unsplash** and are used under the **Unsplash License**: <https://unsplash.com/license>.
 
 The licence allows free use, including commercial use, without permission or attribution. It does not allow selling the photos unaltered or building a competing image service. Photos showing recognisable people are used only as general atmosphere and do not imply endorsement.
 
-The photos are illustrative stock images and do not show actual Happy Tea outlets or products. Replace them with your own photography when it is available.
+The Unsplash photos are illustrative stock images and do not show actual Happy Tea outlets or products. Replace them with your own photography when it is available.
 
 | File(s) | Unsplash photo ID |
 |---|---|
 | hero/hero-filter-coffee, products/filter-coffee | 1758387941825-a6ecaec9c14d |
-| hero/hero-dum-tea, products/dum-tea | 1792143663827-c77f1c1f2d71 |
-| about/tea-tray, banners/menu, brand/og-image | 1720875733075-fd8494df7908 |
+| hero/hero-dum-tea | 1792143663827-c77f1c1f2d71 |
+| about/tea-tray, banners/menu | 1720875733075-fd8494df7908 |
 | about/dum-tea-pour | 1761483281417-778013dc0177 |
 | about/filter-coffee-davara | 1767631086964-75c934aa2400 |
 | banners/order | 1638204378637-2cdf85857f7b |
@@ -27,24 +27,25 @@ The photos are illustrative stock images and do not show actual Happy Tea outlet
 | products/strong-filter-coffee | 1757918391899-1341f7b285fb |
 | products/lemon-iced-tea | 1556679343-c7306c1976bc |
 | products/cookies | 1558961363-fa8fdf82db35 |
-| products/sandwich | 1481070414801-51fd732d7184 |
 | products/brownie | 1606313564200-e75d5e30476c |
 | products/donuts | 1551024601-bec78aea704b |
 | products/hot-chocolate | 1637572815755-c4b80092dce1 |
 | products/korean-bun | 1646544195611-d53d8d334ee4 |
-| products/bun-butter-jam | 1628838032841-bba33793222b |
-| products/maggi | 1681136851377-420455dd3f98 |
 
 Source URL format: `https://images.unsplash.com/photo-<ID>`
 
-## Outlet photos and reviews
+## Photos from the Happy Tea Google Maps listings
 
 | File | Source |
 |---|---|
 | stores/egmore.jpg | Cover photo of the Happy Tea Egmore listing on Google Maps, cropped to the signboard |
 | stores/washermanpet.jpg | Cover photo of the Happy Tea Washermanpet listing on Google Maps, cropped to the signboard and counter |
+| brand/og-image.jpg, gallery/happy-tea-cup.jpg | Happy Tea branded cup artwork (Washermanpet listing) |
+| gallery/neon-logo.jpg, gallery/snack-counter.jpg, gallery/menu-board.jpg | Washermanpet listing |
+| gallery/every-drop.jpg, gallery/good-things.jpg | Egmore listing |
+| products/dum-tea.jpg, products/bun-butter-jam.jpg, products/maggi.jpg, products/sandwich.jpg | Washermanpet listing. **These look like customer photos posted with Google reviews.** Ask the reviewer for permission, or replace them with your own photos. |
 
-These two photos show the real outlets. They were cropped so that no customers appear. **Before launch, confirm the photos were taken by Happy Tea** (owner uploads). If a customer took them, ask that person for permission or replace them with your own photos.
+All of these show the real outlets and products. They were cropped so that no customers appear. **Before launch, confirm the photos were taken by Happy Tea** (owner uploads). If a customer took them, ask that person for permission or replace them with your own photos.
 
 The review quotes in `assets/data/reviews.js` are word-for-word excerpts from public Google reviews (checked December 2026). Each quote is credited to its reviewer and links back to the listing on Google.
 

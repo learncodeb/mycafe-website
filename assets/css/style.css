@@ -383,6 +383,19 @@ body.nav-open { overflow: hidden; }
 .store-rating:hover strong, .store-rating:focus-visible strong { color: var(--blue); }
 .store-rating:hover, .store-rating:focus-visible { text-decoration: underline; }
 
+/* Photo gallery */
+.photo-grid { display: grid; gap: 1rem; grid-template-columns: repeat(2, 1fr); }
+@media (min-width: 900px) { .photo-grid { grid-template-columns: repeat(3, 1fr); gap: 1.5rem; } }
+.photo-grid figure { margin: 0; position: relative; overflow: hidden; border-radius: var(--radius); box-shadow: var(--shadow-sm); background: var(--light-blue); }
+.photo-grid img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; transition: transform .6s ease; }
+.photo-grid figure:hover img { transform: scale(1.04); }
+.photo-grid figcaption {
+  position: absolute; left: 0; right: 0; bottom: 0; padding: 1.6rem .9rem .7rem;
+  color: #fff; font-weight: 700; font-size: .85rem;
+  background: linear-gradient(180deg, transparent, rgba(18, 61, 112, .85));
+}
+@media (prefers-reduced-motion: reduce) { .photo-grid img { transition: none; } }
+
 /* Guest reviews */
 .rating-summary {
   list-style: none; padding: 0; margin: 0 auto 2.5rem; display: flex; flex-wrap: wrap; justify-content: center; gap: .9rem;
