@@ -831,3 +831,5 @@ body.nav-open { overflow: hidden; }
   .earn-table th, .earn-table td { padding: .6rem .45rem; }
   .earn-table th { font-size: .66rem !important; letter-spacing: .03em !important; }
 }
+.dual-single { font-weight: 700; color: var(--navy); white-space: nowrap; }
+.calc-results dd .dual-single { font-family: var(--font-body); font-size: .95rem; }

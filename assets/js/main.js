@@ -388,7 +388,7 @@
     }
   }
 
-  /* ---------- franchise earnings example (8–10% revenue share) ---------- */
+  /* ---------- franchise earnings example (revenue share from config.js) ---------- */
   var calc = $("[data-earnings-calc]");
   if (calc) {
     var FR = CONFIG.franchise || {};
@@ -427,6 +427,7 @@
       return '<span class="pb-months">' + months + " months (</span>" + yrs + ' yrs<span class="pb-months">)</span>';
     }
     var two = function (fn, m) {
+      if (hi === lo) return '<span class="dual-single">' + fn(m, lo) + "</span>";
       return '<span class="dual"><b>' + esc(lo) + "%</b> " + fn(m, lo) + "</span>" +
         (hi !== lo ? '<span class="dual"><b>' + esc(hi) + "%</b> " + fn(m, hi) + "</span>" : "");
     };
