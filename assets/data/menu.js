@@ -24,6 +24,8 @@ window.HAPPYTEA_MENU = {
   categories: [
     { id: "dumtea",    name: "Dum Tea" },
     { id: "filter",    name: "Filter Coffee" },
+    { id: "herbal",    name: "Herbal Tea" },
+    { id: "juices",    name: "Cold-Pressed Juices" },
     { id: "beverages", name: "Beverages" },
     { id: "snacks",    name: "Snacks" },
     { id: "desserts",  name: "Desserts" }
@@ -51,6 +53,32 @@ window.HAPPYTEA_MENU = {
     { name: "Strong Filter Coffee", category: "filter", price: null, featured: true,
       description: "Extra decoction, less milk – for those who like it bold.",
       image: "assets/images/products/strong-filter-coffee.webp", alt: "Steel tumbler of frothy filter coffee" },
+
+    /* ---------- HERBAL TEA ---------- */
+    { name: "Green Tea", category: "herbal", price: null, featured: false,
+      description: "Light, clean and refreshing – gently brewed green tea leaves.",
+      image: "assets/images/products/green-tea.jpg", alt: "Glass cup of golden green tea with fresh tea leaves" },
+    { name: "Avaaram Poo Tea", category: "herbal", price: null, featured: false,
+      description: "A traditional Tamil herbal tea brewed from golden avaaram flowers – mild, floral and comforting.",
+      image: "assets/images/products/avaaram-poo-tea.jpg", alt: "Glass cup of herbal flower tea with flowers floating in it" },
+    { name: "Hibiscus Tea", category: "herbal", price: null, featured: false,
+      description: "Ruby-red tea brewed from hibiscus petals – tangy, floral and refreshing.",
+      image: "assets/images/products/hibiscus-tea.webp", alt: "Cup of ruby-red hibiscus tea surrounded by dried hibiscus petals" },
+    { name: "Pineapple Tea", category: "herbal", price: null, featured: false,
+      description: "A fruity, refreshing cup with the bright, tropical taste of pineapple.",
+      image: "assets/images/products/pineapple-tea.webp", alt: "Glass mug of golden fruit tea" },
+
+    /* ---------- COLD-PRESSED JUICES ----------
+       Only fruit: no added sugar, no essence. */
+    { name: "Grape Juice", category: "juices", price: null, featured: false,
+      description: "Grapes, cold-pressed and nothing else. No added sugar, no essence – just pure fruit.",
+      image: "assets/images/products/grape-juice.webp", alt: "Tall glass of deep purple grape juice" },
+    { name: "Pineapple Juice", category: "juices", price: null, featured: false,
+      description: "Bright, tangy pineapple, cold-pressed into the glass. No added sugar, no essence – just pure fruit.",
+      image: "assets/images/products/pineapple-juice.webp", alt: "Glass of golden pineapple juice beside a whole pineapple" },
+    { name: "Watermelon Juice", category: "juices", price: null, featured: false,
+      description: "Juicy watermelon, cold-pressed for a cool, naturally sweet glass. No added sugar, no essence – just pure fruit.",
+      image: "assets/images/products/watermelon-juice.webp", alt: "Glass of fresh red watermelon juice" },
 
     /* ---------- BEVERAGES ---------- */
     { name: "Hot Chocolate", category: "beverages", price: null, featured: false,

@@ -345,7 +345,7 @@ body.nav-open { overflow: hidden; }
 .search-field { position: relative; max-width: 360px; width: 100%; }
 .search-field svg { position: absolute; left: 1rem; top: 50%; translate: 0 -50%; width: 18px; height: 18px; color: var(--muted); }
 .search-field input { padding-left: 2.8rem !important; border-radius: 999px !important; }
-@media (min-width: 900px) { .menu-toolbar { flex-direction: row-reverse; justify-content: space-between; align-items: flex-start; } .menu-toolbar .search-field { max-width: 300px; flex: none; } }
+@media (min-width: 900px) { .menu-toolbar { gap: 1rem; } .menu-toolbar .search-field { max-width: 360px; width: 100%; flex: none; } }
 .empty-state { text-align: center; color: var(--muted); padding: 2rem; grid-column: 1 / -1; }
 .menu-note {
   margin-top: 2.5rem; text-align: center; color: var(--muted); font-size: .92rem;
@@ -833,3 +833,28 @@ body.nav-open { overflow: hidden; }
 }
 .dual-single { font-weight: 700; color: var(--navy); white-space: nowrap; }
 .calc-results dd .dual-single { font-family: var(--font-body); font-size: .95rem; }
+
+/* ---------- Cold-pressed juice highlight (menu page) ---------- */
+.juice-callout {
+  display: grid; gap: 1.25rem; align-items: center; margin-bottom: 2.5rem;
+  padding: clamp(1.5rem, 3.5vw, 2.25rem); border-radius: var(--radius-lg);
+  background: linear-gradient(135deg, var(--light-blue), var(--white)); border: 1px solid var(--line);
+}
+.juice-callout h2 { font-size: clamp(1.4rem, 2.6vw, 1.9rem); margin: .3rem 0 .5rem; }
+.juice-callout p { color: var(--muted); margin: 0; max-width: 56ch; }
+.juice-points { list-style: none; margin: 0; padding: 0; display: flex; gap: .6rem; flex-wrap: wrap; }
+.juice-points li {
+  background: var(--white); border: 1px solid var(--line); border-radius: 999px;
+  padding: .45rem 1rem; font-weight: 600; color: var(--navy); font-size: .92rem; white-space: nowrap;
+}
+.juice-points strong { color: var(--blue); font-family: var(--font-display); font-size: 1.05rem; margin-right: .15rem; }
+.juice-callout .btn { justify-self: start; }
+@media (min-width: 900px) {
+  .juice-callout { grid-template-columns: 1.4fr auto auto; gap: 2rem; }
+  .juice-points { flex-direction: column; }
+}
+@media (max-width: 639px) {
+  .juice-callout { margin-bottom: 1.5rem; gap: 1rem; }
+  .juice-callout p { font-size: .95rem; }
+  .juice-points li { padding: .35rem .8rem; font-size: .85rem; }
+}

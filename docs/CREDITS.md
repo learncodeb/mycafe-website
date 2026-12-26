@@ -32,6 +32,11 @@ The Unsplash photos are illustrative stock images and do not show actual Happy T
 | products/korean-bun | 1646544195611-d53d8d334ee4 |
 | products/rose-milk | 1692620609860-be6717812f71 |
 | products/hazelnut-coffee | 1561882468-9110e03e0f78 |
+| products/hibiscus-tea | 1563636680-28d36aeb83a4 |
+| products/pineapple-tea | 1792409446442-cfd9df6a92b4 |
+| products/grape-juice | 1741772233769-4672654b297e |
+| products/pineapple-juice | 1705246535138-953e01125cb0 |
+| products/watermelon-juice | 1683531658992-b78c311900a3 |
 
 Source URL format: `https://images.unsplash.com/photo-<ID>`. Files are saved at about 1.5× their display size (product photos 900×900, page banners 2400×900) so they stay sharp on high-resolution phone and laptop screens.
 
@@ -41,8 +46,10 @@ Source URL format: `https://images.unsplash.com/photo-<ID>`. Files are saved at 
 |---|---|
 | products/masala-dum-tea.jpg | `assets/images/img/05_masala_chai.png`, edge line trimmed and cropped square |
 | products/filter-coffee.jpg | `assets/images/img/09_south_indian_filter_coffee.png`, edge line trimmed and cropped square |
+| products/green-tea.jpg | `assets/images/img/07_green_tea.png`, edge line trimmed and cropped square |
+| products/avaaram-poo-tea.jpg | `assets/images/img/08_herbal_tea.png`, edge line trimmed and cropped square (a general herbal flower tea photo, not avaaram flowers specifically) |
 
-These samples are small (about 480–515 px wide), so the square crops are only about 310–350 px. Larger originals (1200 px or more) would look sharper. **Confirm Happy Tea has the right to use them**, for example that you created or licensed them. The other samples in that folder (iced coffee, green tea, herbal tea) are not used yet, because those drinks are not on the menu.
+These samples are small (about 460–515 px wide), so the square crops are only about 310–350 px. Larger originals (1200 px or more) would look sharper. **Confirm Happy Tea has the right to use them**, for example that you created or licensed them. The iced coffee sample is not used yet, because iced coffee is not on the menu.
 
 ## Photos from the Happy Tea Google Maps listings
 
