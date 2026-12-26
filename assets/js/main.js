@@ -388,7 +388,7 @@
     }
   }
 
-  /* ---------- franchise earnings example (7–10% revenue share) ---------- */
+  /* ---------- franchise earnings example (8–10% revenue share) ---------- */
   var calc = $("[data-earnings-calc]");
   if (calc) {
     var FR = CONFIG.franchise || {};
