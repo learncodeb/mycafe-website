@@ -388,6 +388,61 @@
     }
   }
 
+  /* ---------- franchise earnings example (7–10% revenue share) ---------- */
+  var calc = $("[data-earnings-calc]");
+  if (calc) {
+    var FR = CONFIG.franchise || {};
+    var lo = Number(FR.revenueShareMin) > 0 ? Number(FR.revenueShareMin) : null;
+    var hi = Number(FR.revenueShareMax) > 0 ? Number(FR.revenueShareMax) : lo;
+    if (!lo) lo = hi;
+    var days = Number(FR.daysPerMonth) > 0 ? Number(FR.daysPerMonth) : 30;
+    var PH = '<span class="is-placeholder">[share % – to be added]</span>';
+    var inr = function (n) { return "₹" + Math.round(n).toLocaleString("en-IN"); };
+    var at = function (n, p) { return p ? inr(n * p / 100) : PH; };
+    var range = function (n) { return !lo ? PH : (lo === hi ? inr(n * lo / 100) : inr(n * lo / 100) + " – " + inr(n * hi / 100)); };
+    var slider = $("#calc-sales", calc), out = $("#calc-sales-out", calc);
+    var field = function (k) { return $('[data-calc="' + k + '"]'); };
+    var setText = function (k, v) { var el = field(k); if (el) el.textContent = v; };
+
+    if (FR.sliderMin) slider.min = FR.sliderMin;
+    if (FR.sliderMax) slider.max = FR.sliderMax;
+    if (FR.sliderStep) slider.step = FR.sliderStep;
+    if (FR.sliderStart) slider.value = FR.sliderStart;
+    setText("min", inr(slider.min));
+    setText("max", inr(slider.max));
+    setText("days", days);
+    field("pct").innerHTML = !lo ? PH : (lo === hi ? esc(lo) + "%" : esc(lo) + "% to " + esc(hi) + "%");
+    setText("lo-label", lo ? "(at " + lo + "%)" : "");
+    setText("hi-label", hi ? "(at " + hi + "%)" : "");
+    setText("th-lo", lo ? "At " + lo + "% / month" : "Your share / month");
+    setText("th-hi", hi ? "At " + hi + "% / month" : "");
+    if (lo === hi) { var hiRow = field("share-hi"); if (hiRow) hiRow.parentNode.style.display = "none"; }
+
+    function updateCalc() {
+      var daily = Number(slider.value), monthly = daily * days;
+      out.textContent = inr(daily);
+      slider.style.setProperty("--fill", ((daily - slider.min) / (slider.max - slider.min) * 100) + "%");
+      setText("monthly", inr(monthly));
+      field("share-lo").innerHTML = at(monthly, lo);
+      field("share-hi").innerHTML = at(monthly, hi);
+      field("yearly").innerHTML = range(monthly * 12);
+      field("worked").innerHTML = "Example: " + inr(daily) + " a day × " + days + " days = <strong>" + inr(monthly) +
+        "</strong> in monthly sales. " + (lo
+          ? "At " + esc(lo) + "% you earn <strong>" + at(monthly, lo) + "</strong>" +
+            (hi !== lo ? ", and at " + esc(hi) + "% you earn <strong>" + at(monthly, hi) + "</strong>" : "") + " that month."
+          : "Your share is that amount × your revenue share %.");
+    }
+    slider.addEventListener("input", updateCalc);
+    updateCalc();
+
+    var tbody = field("table");
+    if (tbody) {
+      tbody.innerHTML = (FR.exampleDailySales || []).map(function (d) {
+        var m = d * days;
+        return "<tr><td>" + inr(d) + "</td><td>" + inr(m) + "</td><td>" + at(m, lo) + "</td><td>" + (hi !== lo ? at(m, hi) : "") + "</td></tr>";
+      }).join("");
+    }
+  }
   /* ---------- forms ---------- */
   function formReady() {
     var f = CONFIG.forms || {};
