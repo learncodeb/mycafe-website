@@ -69,7 +69,7 @@ The site never shows invented business information. Anything not yet supplied ap
 | 6 | Brand history paragraph | `about.html`: search for `PLACEHOLDER` |
 | 7 | Your domain name | see section 7 |
 | 8 | Privacy policy date and legal review | `privacy.html` |
-| 9 | Franchise (FICO, revenue sharing): fill in the amber **investment, space, revenue share % and agreement term** in "FICO partnership essentials", update the proof-strip figures now and then, and check the FAQ answers match your agreement | `franchise.html`; FAQ text is in two places: the visible FAQ and the `FAQPage` script in `<head>` |
+| 9 | Franchise (FICO, revenue sharing): the "FICO partnership essentials" figures are filled in (from ₹18 lakh, 400–900 sq ft, 9% revenue share, 10-year term renewable by mutual agreement); keep them, the FAQ and `franchise` in `assets/js/config.js` in step if terms change; update the proof-strip figures now and then, and check the FAQ answers match your agreement | `franchise.html`; FAQ text is in two places: the visible FAQ and the `FAQPage` script in `<head>` |
 | 10 | Your real logo, if you have one | see section 8 |
 
 ## 5. Everyday edits
