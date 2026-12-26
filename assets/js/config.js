@@ -60,8 +60,8 @@ window.HAPPYTEA_CONFIG = {
   franchise: {
     revenueShareMin: 7,
     revenueShareMax: 10,
-    exampleDailySales: [5000, 10000, 15000, 25000],
-    sliderMin: 5000,
+    exampleDailySales: [10000, 15000, 20000, 25000],
+    sliderMin: 10000,
     sliderMax: 30000,
     sliderStep: 500,
     sliderStart: 10000,
