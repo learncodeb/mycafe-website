@@ -61,8 +61,8 @@ window.HAPPYTEA_CONFIG = {
     revenueShareMin: 7,
     revenueShareMax: 10,
     exampleDailySales: [5000, 10000, 15000, 25000],
-    sliderMin: 1000,
-    sliderMax: 50000,
+    sliderMin: 5000,
+    sliderMax: 30000,
     sliderStep: 500,
     sliderStart: 10000,
     daysPerMonth: 30
