@@ -8,7 +8,7 @@ The Unsplash photos are illustrative stock images and do not show actual Happy T
 
 | File(s) | Unsplash photo ID |
 |---|---|
-| hero/hero-filter-coffee, products/filter-coffee | 1758387941825-a6ecaec9c14d |
+| hero/hero-filter-coffee | 1758387941825-a6ecaec9c14d |
 | hero/hero-dum-tea | 1792143663827-c77f1c1f2d71 |
 | about/tea-tray, banners/menu | 1720875733075-fd8494df7908 |
 | about/dum-tea-pour | 1761483281417-778013dc0177 |
@@ -21,7 +21,6 @@ The Unsplash photos are illustrative stock images and do not show actual Happy T
 | about/brewing | 1442512595331-e89e73853f31 |
 | about/interior | 1521017432531-fbd92d768814 |
 | about/cafe-garden | 1600093463592-8e36ae95ef56 |
-| products/masala-dum-tea | 1786161320176-96236ee66981 |
 | products/ginger-dum-tea | 1661499102718-aebb4886a0bc |
 | products/elaichi-dum-tea | 1583836632332-53825ce55a03 |
 | products/strong-filter-coffee | 1757918391899-1341f7b285fb |
@@ -31,8 +30,19 @@ The Unsplash photos are illustrative stock images and do not show actual Happy T
 | products/donuts | 1551024601-bec78aea704b |
 | products/hot-chocolate | 1637572815755-c4b80092dce1 |
 | products/korean-bun | 1646544195611-d53d8d334ee4 |
+| products/rose-milk | 1692620609860-be6717812f71 |
+| products/hazelnut-coffee | 1561882468-9110e03e0f78 |
 
-Source URL format: `https://images.unsplash.com/photo-<ID>`
+Source URL format: `https://images.unsplash.com/photo-<ID>`. Files are saved at about 1.5× their display size (product photos 900×900, page banners 2400×900) so they stay sharp on high-resolution phone and laptop screens.
+
+## Sample images supplied by Happy Tea
+
+| File | Source |
+|---|---|
+| products/masala-dum-tea.jpg | `assets/images/img/05_masala_chai.png`, edge line trimmed and cropped square |
+| products/filter-coffee.jpg | `assets/images/img/09_south_indian_filter_coffee.png`, edge line trimmed and cropped square |
+
+These samples are small (about 480–515 px wide), so the square crops are only about 310–350 px. Larger originals (1200 px or more) would look sharper. **Confirm Happy Tea has the right to use them**, for example that you created or licensed them. The other samples in that folder (iced coffee, green tea, herbal tea) are not used yet, because those drinks are not on the menu.
 
 ## Photos from the Happy Tea Google Maps listings
 
