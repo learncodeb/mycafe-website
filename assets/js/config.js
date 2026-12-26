@@ -65,7 +65,10 @@ window.HAPPYTEA_CONFIG = {
     sliderMax: 30000,
     sliderStep: 500,
     sliderStart: 10000,
-    daysPerMonth: 30
+    daysPerMonth: 30,
+    /* Example investment used for the ROI and payback figures (₹). */
+    exampleInvestment: 1800000,
+    exampleInvestmentLabel: "₹18 lakh"
   },
 
   /* FORMS – see README → "Activating the forms".

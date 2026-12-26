@@ -418,6 +418,22 @@
     setText("th-hi", hi ? "At " + hi + "% / month" : "");
     if (lo === hi) { var hiRow = field("share-hi"); if (hiRow) hiRow.parentNode.style.display = "none"; }
 
+    var inv = Number(FR.exampleInvestment) > 0 ? Number(FR.exampleInvestment) : null;
+    var invLabel = FR.exampleInvestmentLabel || (inv ? inr(inv) : "");
+    $all("[data-calc-inv]").forEach(function (el) { el.textContent = invLabel; });
+    function roiPct(monthly, p) { return Math.round(monthly * 12 * p / 100 / inv * 1000) / 10; }
+    function payback(monthly, p) {
+      var months = Math.ceil(inv / (monthly * p / 100)), yrs = Math.round(months / 12 * 10) / 10;
+      return '<span class="pb-months">' + months + " months (</span>" + yrs + ' yrs<span class="pb-months">)</span>';
+    }
+    var two = function (fn, m) {
+      return '<span class="dual"><b>' + esc(lo) + "%</b> " + fn(m, lo) + "</span>" +
+        (hi !== lo ? '<span class="dual"><b>' + esc(hi) + "%</b> " + fn(m, hi) + "</span>" : "");
+    };
+    if (!inv || !lo) {
+      ["roi", "payback"].forEach(function (k) { var el = field(k); if (el) el.parentNode.style.display = "none"; });
+    }
+
     function updateCalc() {
       var daily = Number(slider.value), monthly = daily * days;
       out.textContent = inr(daily);
@@ -426,6 +442,10 @@
       field("share-lo").innerHTML = at(monthly, lo);
       field("share-hi").innerHTML = at(monthly, hi);
       field("yearly").innerHTML = range(monthly * 12);
+      if (inv && lo) {
+        field("roi").innerHTML = roiPct(monthly, lo) + "%" + (hi !== lo ? " – " + roiPct(monthly, hi) + "%" : "");
+        field("payback").innerHTML = two(payback, monthly);
+      }
       field("worked").innerHTML = "Example: " + inr(daily) + " a day × " + days + " days = <strong>" + inr(monthly) +
         "</strong> in monthly sales. " + (lo
           ? "At " + esc(lo) + "% you earn <strong>" + at(monthly, lo) + "</strong>" +
@@ -439,7 +459,9 @@
     if (tbody) {
       tbody.innerHTML = (FR.exampleDailySales || []).map(function (d) {
         var m = d * days;
-        return "<tr><td>" + inr(d) + "</td><td>" + inr(m) + "</td><td>" + at(m, lo) + "</td><td>" + (hi !== lo ? at(m, hi) : "") + "</td></tr>";
+        return "<tr><td>" + inr(d) + "</td><td>" + inr(m) + "</td><td>" + two(at, m) + "</td><td>" +
+          (inv && lo ? two(function (mm, p) { return roiPct(mm, p) + "%"; }, m) : "–") + "</td><td>" +
+          (inv && lo ? two(payback, m) : "–") + "</td></tr>";
       }).join("");
     }
   }
