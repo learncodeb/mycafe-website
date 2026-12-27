@@ -99,7 +99,7 @@ window.HAPPYTEA_MENU = {
     /* ---------- SNACKS ---------- */
     { name: "Bun Butter Jam", category: "snacks", price: null, featured: true,
       description: "Soft bun with butter and sweet jam – the classic partner for a hot cup of tea.",
-      image: "assets/images/products/bun-butter-jam.webp", alt: "Soft bun split open and spread with butter and jam" },
+      image: "assets/images/products/bun-butter-jam-red.webp", alt: "Soft buns cut open with a layer of red jam, served with chai in a clay cup" },
     { name: "Korean Bun", category: "snacks", price: null, featured: true,
       description: "Soft bun filled with sweet cream cheese and brushed with garlic butter.",
       image: "assets/images/products/korean-bun.webp", alt: "Korean cream cheese garlic bun on a plate" },

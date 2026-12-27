@@ -30,7 +30,7 @@ The Unsplash photos are illustrative stock images and do not show actual Happy T
 | products/donuts | 1551024601-bec78aea704b |
 | products/hot-chocolate | 1637572815755-c4b80092dce1 |
 | products/korean-bun | 1646544195611-d53d8d334ee4 |
-| products/bun-butter-jam | 1628838032841-bba33793222b |
+| products/bun-butter-jam-red | 1697104952595-123dd6f19c23 |
 | products/maggi-masala-noodles | 1749409247614-ed616a5bf223 |
 | products/grilled-sandwich | 1528736235302-52922df5c122 |
 | products/rose-milk | 1692620609860-be6717812f71 |
