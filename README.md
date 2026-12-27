@@ -69,7 +69,7 @@ The site never shows invented business information. Anything not yet supplied ap
 | 6 | Brand story ("Our journey") is written from confirmed facts only. If you like, add the founding year, founder names and first outlet, and check the Google rating figures now and then | `about.html` → "Our journey" |
 | 7 | Your domain name | see section 7 |
 | 8 | Privacy policy date and legal review | `privacy.html` |
-| 9 | Franchise (FICO, revenue sharing): the "FICO partnership essentials" figures are filled in (from ₹15 lakh plus the shop's rental advance, 400–900 sq ft, 10% revenue share, 10-year term renewable by mutual agreement); keep them, the FAQ and `franchise` in `assets/js/config.js` in step if terms change; update the proof-strip figures now and then, and check the FAQ answers match your agreement | `franchise.html`; FAQ text is in two places: the visible FAQ and the `FAQPage` script in `<head>` |
+| 9 | Franchise (FICO, revenue sharing): the "FICO partnership essentials" figures are filled in (from ₹15 lakh plus GST, plus the shop's rental advance, 400–900 sq ft, 10% revenue share, 10-year term renewable by mutual agreement); keep them, the FAQ and `franchise` in `assets/js/config.js` in step if terms change; update the proof-strip figures now and then, and check the FAQ answers match your agreement | `franchise.html`; FAQ text is in two places: the visible FAQ and the `FAQPage` script in `<head>` |
 | 10 | Your real logo, if you have one | see section 8 |
 
 ## 5. Everyday edits

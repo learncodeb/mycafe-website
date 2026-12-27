@@ -861,6 +861,7 @@ body.nav-open { overflow: hidden; }
   .juice-callout p { font-size: .95rem; }
   .juice-points li { padding: .35rem .8rem; font-size: .85rem; }
 }
+.fig-mark { font-size: .7em; line-height: 0; vertical-align: super; margin-left: .1em; color: var(--blue); }
 .key-figures dd small { display: block; margin-top: .3rem; font-family: var(--font-body); font-size: .8rem; line-height: 1.4; color: var(--muted); }
 
 /* Anything with the hidden attribute stays hidden, even if a class sets display. */
