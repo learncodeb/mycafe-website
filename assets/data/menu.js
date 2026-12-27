@@ -37,16 +37,16 @@ window.HAPPYTEA_MENU = {
     /* ---------- DUM TEA (signature) ---------- */
     { name: "Happy Tea", category: "dumtea", price: null, featured: true,
       description: "Our signature tea – slow-brewed on dum with milk for a rich, full-bodied cup.",
-      image: "assets/images/products/dum-tea.jpg", alt: "Glass of Happy Tea dum tea on a blue table, with the green Happy Tea wall behind" },
+      image: "assets/images/products/happy-tea-cup.jpg", alt: "Blue Happy Tea cup with tea splashing out of the top" },
     { name: "Masala Dum Tea", category: "dumtea", price: null, featured: true,
       description: "Dum tea brewed with warming spices for a bold, aromatic kick.",
       image: "assets/images/products/masala-dum-tea.jpg", alt: "Glass cup of masala tea with cinnamon sticks and cardamom pods" },
     { name: "Ginger Dum Tea", category: "dumtea", price: null, featured: false,
       description: "Fresh ginger brewed into our dum tea – warming and refreshing.",
-      image: "assets/images/products/ginger-dum-tea.webp", alt: "Tea being poured into a glass" },
+      image: "assets/images/products/ginger-dum-tea-chai.webp", alt: "Glasses of milky ginger tea with sliced ginger, star anise and cardamom" },
     { name: "Elaichi Dum Tea", category: "dumtea", price: null, featured: false,
       description: "Fragrant cardamom and slow-brewed tea, a timeless favourite.",
-      image: "assets/images/products/elaichi-dum-tea.webp", alt: "Glass mug of milky tea on a table with warm lights behind" },
+      image: "assets/images/products/elaichi-dum-tea-chai.webp", alt: "Mug of milky cardamom tea with green cardamom pods beside it" },
 
     /* ---------- FILTER COFFEE (signature) ---------- */
     { name: "Classic Filter Coffee", category: "filter", price: null, featured: true,

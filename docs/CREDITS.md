@@ -21,8 +21,8 @@ The Unsplash photos are illustrative stock images and do not show actual Happy T
 | about/brewing | 1442512595331-e89e73853f31 |
 | about/interior | 1521017432531-fbd92d768814 |
 | about/cafe-garden | 1600093463592-8e36ae95ef56 |
-| products/ginger-dum-tea | 1661499102718-aebb4886a0bc |
-| products/elaichi-dum-tea | 1583836632332-53825ce55a03 |
+| products/ginger-dum-tea-chai | 1708782340355-5402aaf57201 |
+| products/elaichi-dum-tea-chai | 1648192312898-838f9b322f47 |
 | products/strong-filter-coffee | 1757918391899-1341f7b285fb |
 | products/lemon-iced-tea | 1556679343-c7306c1976bc |
 | products/cookies | 1558961363-fa8fdf82db35 |
@@ -57,10 +57,10 @@ These samples are small (about 460–515 px wide), so the square crops are only 
 |---|---|
 | stores/egmore.jpg | Cover photo of the Happy Tea Egmore listing on Google Maps, cropped to the signboard |
 | stores/washermanpet.jpg | Cover photo of the Happy Tea Washermanpet listing on Google Maps, cropped to the signboard and counter |
-| brand/og-image.jpg, gallery/happy-tea-cup.jpg, hero/hero-happy-tea-cup.jpg (portrait crop used as the homepage hero image) | Happy Tea branded cup artwork (Washermanpet listing) |
+| brand/og-image.jpg, gallery/happy-tea-cup.jpg, hero/hero-happy-tea-cup.jpg (portrait crop used as the homepage hero image), products/happy-tea-cup.jpg (square crop for the Happy Tea menu item) | Happy Tea branded cup artwork (Washermanpet listing) |
 | gallery/neon-logo.jpg, gallery/snack-counter.jpg, gallery/menu-board.jpg | Washermanpet listing |
 | gallery/every-drop.jpg, gallery/good-things.jpg | Egmore listing |
-| products/dum-tea.jpg, products/bun-butter-jam.jpg, products/maggi.jpg, products/sandwich.jpg | Washermanpet listing. **These look like customer photos posted with Google reviews.** Ask the reviewer for permission, or replace them with your own photos. |
+| products/bun-butter-jam.jpg, products/maggi.jpg, products/sandwich.jpg | Washermanpet listing. **These look like customer photos posted with Google reviews.** Ask the reviewer for permission, or replace them with your own photos. |
 
 All of these show the real outlets and products. They were cropped so that no customers appear. **Before launch, confirm the photos were taken by Happy Tea** (owner uploads). If a customer took them, ask that person for permission or replace them with your own photos.
 
