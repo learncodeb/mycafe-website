@@ -57,7 +57,7 @@ These samples are small (about 460–515 px wide), so the square crops are only 
 |---|---|
 | stores/egmore.jpg | Cover photo of the Happy Tea Egmore listing on Google Maps, cropped to the signboard |
 | stores/washermanpet.jpg | Cover photo of the Happy Tea Washermanpet listing on Google Maps, cropped to the signboard and counter |
-| brand/og-image.jpg, gallery/happy-tea-cup.jpg | Happy Tea branded cup artwork (Washermanpet listing) |
+| brand/og-image.jpg, gallery/happy-tea-cup.jpg, hero/hero-happy-tea-cup.jpg (portrait crop used as the homepage hero image) | Happy Tea branded cup artwork (Washermanpet listing) |
 | gallery/neon-logo.jpg, gallery/snack-counter.jpg, gallery/menu-board.jpg | Washermanpet listing |
 | gallery/every-drop.jpg, gallery/good-things.jpg | Egmore listing |
 | products/dum-tea.jpg, products/bun-butter-jam.jpg, products/maggi.jpg, products/sandwich.jpg | Washermanpet listing. **These look like customer photos posted with Google reviews.** Ask the reviewer for permission, or replace them with your own photos. |
