@@ -28,7 +28,7 @@ The Unsplash photos are illustrative stock images and do not show actual Happy T
 | products/cookies | 1558961363-fa8fdf82db35 |
 | products/brownie | 1606313564200-e75d5e30476c |
 | products/donuts | 1551024601-bec78aea704b |
-| products/hot-chocolate | 1637572815755-c4b80092dce1 |
+| products/hot-chocolate-rich | 1517578239113-b03992dcdd25 |
 | products/korean-bun | 1646544195611-d53d8d334ee4 |
 | products/maggi-noodles-fork | 1684707878393-02606f779d7f |
 | products/grilled-sandwich | 1528736235302-52922df5c122 |

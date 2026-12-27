@@ -85,7 +85,7 @@ window.HAPPYTEA_MENU = {
     /* ---------- BEVERAGES ---------- */
     { name: "Hot Chocolate", category: "beverages", price: null, featured: false,
       description: "Rich, creamy hot chocolate – a cosy treat for any time of day.",
-      image: "assets/images/products/hot-chocolate.webp", alt: "Mug of hot chocolate topped with marshmallows" },
+      image: "assets/images/products/hot-chocolate-rich.webp", alt: "Cup of rich, thick hot chocolate dripping down the sides onto a saucer" },
     { name: "Hazelnut Coffee", category: "beverages", price: null, featured: false,
       description: "Smooth coffee and milk with a sweet, nutty hazelnut flavour.",
       image: "assets/images/products/hazelnut-coffee.webp", alt: "Glass cup of milky coffee with latte art on a saucer" },
