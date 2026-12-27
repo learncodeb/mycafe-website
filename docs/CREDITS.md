@@ -36,7 +36,7 @@ The Unsplash photos are illustrative stock images and do not show actual Happy T
 | products/hazelnut-coffee | 1561882468-9110e03e0f78 |
 | products/hibiscus-tea | 1563636680-28d36aeb83a4 |
 | products/pineapple-tea-hot | 1712056407267-1a38c7024a8f |
-| products/avaaram-poo-senna | 1715500923915-af59cdeeb076 |
+| products/avaaram-poo-tea-glass (combined image: tea photo with a round inset of the flower photo) | 1605540443725-7e216f615d9f (tea), 1715500923915-af59cdeeb076 (avaaram flowers) |
 | products/grape-juice | 1741772233769-4672654b297e |
 | products/pineapple-juice | 1705246535138-953e01125cb0 |
 | products/watermelon-juice | 1683531658992-b78c311900a3 |

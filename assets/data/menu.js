@@ -62,7 +62,7 @@ window.HAPPYTEA_MENU = {
       image: "assets/images/products/green-tea.jpg", alt: "Glass cup of golden green tea with fresh tea leaves" },
     { name: "Avaaram Poo Tea", category: "herbal", price: null, featured: false,
       description: "A traditional Tamil herbal tea brewed from golden avaaram flowers (Senna auriculata) – mild, floral and comforting.",
-      image: "assets/images/products/avaaram-poo-senna.webp", alt: "Bright yellow avaaram (Senna auriculata) flowers among green leaves" },
+      image: "assets/images/products/avaaram-poo-tea-glass.jpg", alt: "Glass cup and teapot of golden herbal flower tea, with an inset of yellow avaaram (Senna auriculata) flowers" },
     { name: "Hibiscus Tea", category: "herbal", price: null, featured: false,
       description: "Ruby-red tea brewed from hibiscus petals – tangy, floral and refreshing.",
       image: "assets/images/products/hibiscus-tea.webp", alt: "Cup of ruby-red hibiscus tea surrounded by dried hibiscus petals" },
