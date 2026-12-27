@@ -165,6 +165,14 @@
   $all("[data-year]").forEach(function (el) { el.textContent = new Date().getFullYear(); });
 
   /* ---------- menu / products ---------- */
+  /* Categories or items marked hidden: true in menu.js are left out everywhere. */
+  var hiddenCat = {};
+  MENU.categories = (MENU.categories || []).filter(function (c) {
+    if (c.hidden) { hiddenCat[c.id] = true; return false; }
+    return true;
+  });
+  MENU.items = (MENU.items || []).filter(function (i) { return !i.hidden && !hiddenCat[i.category]; });
+
   var catName = {};
   (MENU.categories || []).forEach(function (c) { catName[c.id] = c.name; });
 

@@ -859,3 +859,6 @@ body.nav-open { overflow: hidden; }
   .juice-points li { padding: .35rem .8rem; font-size: .85rem; }
 }
 .key-figures dd small { display: block; margin-top: .3rem; font-family: var(--font-body); font-size: .8rem; line-height: 1.4; color: var(--muted); }
+
+/* Anything with the hidden attribute stays hidden, even if a class sets display. */
+[hidden] { display: none !important; }
