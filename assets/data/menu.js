@@ -105,7 +105,7 @@ window.HAPPYTEA_MENU = {
       image: "assets/images/products/korean-bun.webp", alt: "Korean cream cheese garlic bun on a plate" },
     { name: "Maggi", category: "snacks", price: null, featured: false,
       description: "Hot, comforting masala noodles, cooked fresh to order.",
-      image: "assets/images/products/maggi-yellow.webp", alt: "Steaming plate of yellow masala noodles with tomato, onion and coriander" },
+      image: "assets/images/products/maggi-noodles-fork.webp", alt: "Forkful of hot, golden-yellow masala noodles lifted from a bowl" },
     { name: "Sandwich", category: "snacks", price: null, featured: false,
       description: "Toasted sandwich with a generous filling.",
       image: "assets/images/products/grilled-sandwich.webp", alt: "Golden grilled sandwich with a corn and cheese filling" },
