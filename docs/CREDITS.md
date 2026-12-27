@@ -66,4 +66,4 @@ All of these show the real outlets and products. They were cropped so that no cu
 
 The review quotes in `assets/data/reviews.js` are word-for-word excerpts from public Google reviews (checked December 2026). Each quote is credited to its reviewer and links back to the listing on Google.
 
-The logo mark, favicon and all icons are original artwork created for this site. Fonts (Playfair Display, Manrope) are served from Google Fonts under the SIL Open Font License.
+The logo badge (`brand/logo-badge.svg`, also used as `favicon.svg`) is a vector redraw of the Happy Tea "H" badge seen on the Washermanpet counter (`gallery/snack-counter.jpg`). Replace it with the official logo file if you have one. All other icons are original artwork created for this site. Fonts (Playfair Display, Manrope) are served from Google Fonts under the SIL Open Font License.

@@ -37,7 +37,7 @@ window.HAPPYTEA_CONFIG = {
     /* Head-office / main business address (one line) */
     address: "",
     /* Opening hours text for the contact page, e.g. "Mon–Sun: 7:00 AM – 11:00 PM" */
-    hours: "Egmore: 7:00 AM – 10:00 PM · Washermanpet: 6:00 AM – 10:00 PM (all days)",
+    hours: "7:00 AM – 9:30 PM, all days (both outlets)",
     /* What Google Maps should search for (used for the contact-page map) */
     mapsQuery: "Chennai, Tamil Nadu"
   },

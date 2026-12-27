@@ -144,7 +144,7 @@ Choose either the `www` or the non-`www` version and use it consistently. Redire
 
 ## 8. Logo
 
-`assets/images/brand/logo-mark.svg` is an original placeholder mark (a cup with a smile). If you have an official logo, save it as `logo-mark.svg` (or `.png`), square, in the same folder, and update `favicon.svg` too. The text "Happy Tea / Sip Smile and Repeat" next to the logo is in the header of each page.
+`assets/images/brand/logo-badge.svg` is the Happy Tea "H" badge (wavy ring, H and tea cup), redrawn as a vector from the badge on the Washermanpet counter. `favicon.svg` (the browser-tab icon) is a copy of the same file. If you have the official logo file from your designer, replace both with it, keeping it square. Use a new file name for the header logo so returning visitors see the change straight away. The text "Happy Tea / Sip Smile and Repeat" next to the logo is in the header of each page.
 
 ## 9. SEO checklist after launch
 
