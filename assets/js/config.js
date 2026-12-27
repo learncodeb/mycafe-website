@@ -53,13 +53,13 @@ window.HAPPYTEA_CONFIG = {
 
   /* FRANCHISE EARNINGS EXAMPLE (franchise page calculator and table).
      revenueShareMin / revenueShareMax: the partner's share of revenue (sales),
-       in %. Currently 9% (set both to the same value for a single rate, or different values to show a range).
+       in %. Currently 10% (set both to the same value for a single rate, or different values to show a range).
      exampleDailySales: the daily sales levels used in the example table (₹).
      sliderMin / sliderMax / sliderStep / sliderStart: the calculator slider (₹ per day).
      daysPerMonth: days the outlet is open in a month. */
   franchise: {
-    revenueShareMin: 9,
-    revenueShareMax: 9,
+    revenueShareMin: 10,
+    revenueShareMax: 10,
     exampleDailySales: [15000, 20000, 25000, 30000],
     sliderMin: 15000,
     sliderMax: 30000,
