@@ -30,7 +30,6 @@ The Unsplash photos are illustrative stock images and do not show actual Happy T
 | products/donuts | 1551024601-bec78aea704b |
 | products/hot-chocolate | 1637572815755-c4b80092dce1 |
 | products/korean-bun | 1646544195611-d53d8d334ee4 |
-| products/bun-butter-jam-red | 1697104952595-123dd6f19c23 |
 | products/maggi-masala-noodles | 1749409247614-ed616a5bf223 |
 | products/grilled-sandwich | 1528736235302-52922df5c122 |
 | products/rose-milk | 1692620609860-be6717812f71 |
@@ -51,6 +50,7 @@ Source URL format: `https://images.unsplash.com/photo-<ID>`. Files are saved at 
 | products/filter-coffee.jpg | `assets/images/img/09_south_indian_filter_coffee.png`, edge line trimmed and cropped square (also used in the homepage hero circle) |
 | products/green-tea.jpg | `assets/images/img/07_green_tea.png`, edge line trimmed and cropped square |
 | products/avaaram-poo-tea.jpg | `assets/images/img/08_herbal_tea.png`, edge line trimmed and cropped square (a general herbal flower tea photo, not avaaram flowers specifically) |
+| products/bun-butter-jam-plate.jpg | Image supplied by the owner (600×600). Its original source isn't recorded: **confirm Happy Tea has the right to use it**, or replace it with a photo of your own bun. |
 
 These samples are small (about 460–515 px wide), so the square crops are only about 310–350 px. Larger originals (1200 px or more) would look sharper. **Confirm Happy Tea has the right to use them**, for example that you created or licensed them. The iced coffee sample is not used yet, because iced coffee is not on the menu.
 
