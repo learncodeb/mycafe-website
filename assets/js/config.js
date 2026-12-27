@@ -61,10 +61,10 @@ window.HAPPYTEA_CONFIG = {
     revenueShareMin: 10,
     revenueShareMax: 10,
     exampleDailySales: [15000, 20000, 25000, 30000],
-    sliderMin: 15000,
+    sliderMin: 12000,
     sliderMax: 30000,
     sliderStep: 500,
-    sliderStart: 15000,
+    sliderStart: 12000,
     daysPerMonth: 30,
     /* Example investment used for the ROI and payback figures (₹). */
     exampleInvestment: 1500000,
