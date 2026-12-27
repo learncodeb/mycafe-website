@@ -28,14 +28,15 @@ The Unsplash photos are illustrative stock images and do not show actual Happy T
 | products/cookies | 1558961363-fa8fdf82db35 |
 | products/brownie | 1606313564200-e75d5e30476c |
 | products/donuts | 1551024601-bec78aea704b |
-| products/hot-chocolate-rich | 1517578239113-b03992dcdd25 |
+| products/hot-chocolate-pour | 1542990253-0d0f5be5f0ed |
 | products/korean-bun | 1646544195611-d53d8d334ee4 |
 | products/maggi-noodles-fork | 1684707878393-02606f779d7f |
 | products/grilled-sandwich | 1528736235302-52922df5c122 |
 | products/rose-milk | 1692620609860-be6717812f71 |
 | products/hazelnut-coffee | 1561882468-9110e03e0f78 |
 | products/hibiscus-tea | 1563636680-28d36aeb83a4 |
-| products/pineapple-tea | 1792409446442-cfd9df6a92b4 |
+| products/pineapple-tea-hot | 1712056407267-1a38c7024a8f |
+| products/avaaram-poo-senna | 1715500923915-af59cdeeb076 |
 | products/grape-juice | 1741772233769-4672654b297e |
 | products/pineapple-juice | 1705246535138-953e01125cb0 |
 | products/watermelon-juice | 1683531658992-b78c311900a3 |
@@ -49,7 +50,6 @@ Source URL format: `https://images.unsplash.com/photo-<ID>`. Files are saved at 
 | products/masala-dum-tea.jpg | `assets/images/img/05_masala_chai.png`, edge line trimmed and cropped square |
 | products/filter-coffee.jpg | `assets/images/img/09_south_indian_filter_coffee.png`, edge line trimmed and cropped square (also used in the homepage hero circle) |
 | products/green-tea.jpg | `assets/images/img/07_green_tea.png`, edge line trimmed and cropped square |
-| products/avaaram-poo-tea.jpg | `assets/images/img/08_herbal_tea.png`, edge line trimmed and cropped square (a general herbal flower tea photo, not avaaram flowers specifically) |
 | products/bun-butter-jam-plate.jpg | Image supplied by the owner (600×600). Its original source isn't recorded: **confirm Happy Tea has the right to use it**, or replace it with a photo of your own bun. |
 
 These samples are small (about 460–515 px wide), so the square crops are only about 310–350 px. Larger originals (1200 px or more) would look sharper. **Confirm Happy Tea has the right to use them**, for example that you created or licensed them. The iced coffee sample is not used yet, because iced coffee is not on the menu.

@@ -61,14 +61,14 @@ window.HAPPYTEA_MENU = {
       description: "Light, clean and refreshing – gently brewed green tea leaves.",
       image: "assets/images/products/green-tea.jpg", alt: "Glass cup of golden green tea with fresh tea leaves" },
     { name: "Avaaram Poo Tea", category: "herbal", price: null, featured: false,
-      description: "A traditional Tamil herbal tea brewed from golden avaaram flowers – mild, floral and comforting.",
-      image: "assets/images/products/avaaram-poo-tea.jpg", alt: "Glass cup of herbal flower tea with flowers floating in it" },
+      description: "A traditional Tamil herbal tea brewed from golden avaaram flowers (Senna auriculata) – mild, floral and comforting.",
+      image: "assets/images/products/avaaram-poo-senna.webp", alt: "Bright yellow avaaram (Senna auriculata) flowers among green leaves" },
     { name: "Hibiscus Tea", category: "herbal", price: null, featured: false,
       description: "Ruby-red tea brewed from hibiscus petals – tangy, floral and refreshing.",
       image: "assets/images/products/hibiscus-tea.webp", alt: "Cup of ruby-red hibiscus tea surrounded by dried hibiscus petals" },
     { name: "Pineapple Tea", category: "herbal", price: null, featured: false,
-      description: "A fruity, refreshing cup with the bright, tropical taste of pineapple.",
-      image: "assets/images/products/pineapple-tea.webp", alt: "Glass mug of golden fruit tea" },
+      description: "A warm, soothing cup of hot tea with the bright, tropical taste of pineapple.",
+      image: "assets/images/products/pineapple-tea-hot.webp", alt: "Glass of hot golden tea with fruit pieces and fresh mint" },
 
     /* ---------- COLD-PRESSED JUICES ----------
        Only fruit: no added sugar, no essence. */
@@ -85,7 +85,7 @@ window.HAPPYTEA_MENU = {
     /* ---------- BEVERAGES ---------- */
     { name: "Hot Chocolate", category: "beverages", price: null, featured: false,
       description: "Rich, creamy hot chocolate – a cosy treat for any time of day.",
-      image: "assets/images/products/hot-chocolate-rich.webp", alt: "Cup of rich, thick hot chocolate dripping down the sides onto a saucer" },
+      image: "assets/images/products/hot-chocolate-pour.webp", alt: "Hot chocolate being poured into a cup, dusted with cocoa, with chocolate pieces beside it" },
     { name: "Hazelnut Coffee", category: "beverages", price: null, featured: false,
       description: "Smooth coffee and milk with a sweet, nutty hazelnut flavour.",
       image: "assets/images/products/hazelnut-coffee.webp", alt: "Glass cup of milky coffee with latte art on a saucer" },
