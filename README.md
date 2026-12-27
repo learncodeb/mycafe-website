@@ -144,7 +144,7 @@ Choose either the `www` or the non-`www` version and use it consistently. Redire
 
 ## 8. Logo
 
-`assets/images/brand/logo-badge.svg` is the Happy Tea "H" badge (wavy ring, H and tea cup), redrawn as a vector from the badge on the Washermanpet counter. The browser-tab and home-screen icons (`favicon.ico`, `favicon-32x32.png`, `apple-touch-icon.png`, `icon-192.png`, `icon-512.png` in the main folder) are square crops of the branded Happy Tea cup photo (`gallery/happy-tea-cup.jpg`). If you have the official logo file from your designer, replace the badge with it, keeping it square. Use a new file name for the header logo so returning visitors see the change straight away. The text "Happy Tea / Sip Smile and Repeat" next to the logo is in the header of each page.
+`assets/images/brand/logo-h.svg` is the Happy Tea "H" (the chunky H with the tea glass and hearts) from the branded cup (`gallery/happy-tea-cup.jpg`), redrawn as a vector on a blue circle. The browser-tab and home-screen icons (`favicon.ico`, `favicon-32x32.png`, `apple-touch-icon.png`, `icon-192.png`, `icon-512.png` in the main folder) are square crops of the branded Happy Tea cup photo (`gallery/happy-tea-cup.jpg`). If you have the official logo file from your designer, replace the badge with it, keeping it square. Use a new file name for the header logo so returning visitors see the change straight away. The text "Happy Tea / Sip Smile and Repeat" next to the logo is in the header of each page.
 
 ## 9. SEO checklist after launch
 
