@@ -885,3 +885,5 @@ body { overflow-x: clip; }
   .calc input[type="range"]::-webkit-slider-thumb { width: 32px; height: 32px; }
   .calc input[type="range"]::-moz-range-thumb { width: 26px; height: 26px; }
 }
+/* About page: brand story */
+.story-title { margin: 1.75rem 0 .6rem; color: var(--navy); }
