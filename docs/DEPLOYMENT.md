@@ -27,7 +27,7 @@ This guide takes you from the files on your computer to a live, HTTPS-secured we
 
 **Option 1: in the browser (easiest)**
 1. On the new, empty repository page, click the link **"uploading an existing file"**.
-2. Open the `website` folder on your computer (`C:\BB\HT\website`). Select **everything inside it**: all `.html` files, `assets`, `docs`, `favicon.svg`, `robots.txt`, `sitemap.xml`, `site.webmanifest`, `_headers`, `README.md` and `.gitignore`. Drag the selection onto the GitHub page.
+2. Open the `website` folder on your computer (`C:\BB\HT\website`). Select **everything inside it**: all `.html` files, `assets`, `docs`, the icon files (`favicon.ico`, `favicon-32x32.png`, `apple-touch-icon.png`, `icon-192.png`, `icon-512.png`), `robots.txt`, `sitemap.xml`, `site.webmanifest`, `_headers`, `README.md` and `.gitignore`. Drag the selection onto the GitHub page.
    - Upload the **contents** of the folder, not the `website` folder itself. `index.html` must be at the top level of the repository.
    - Chrome and Edge keep sub-folders (such as `assets/images/products`) when you drag them.
 3. Wait for all files to finish uploading. In **Commit changes**, type `Initial website` and click **Commit changes**.
