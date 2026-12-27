@@ -12,7 +12,7 @@ The Unsplash photos are illustrative stock images and do not show actual Happy T
 | hero/hero-dum-tea | 1792143663827-c77f1c1f2d71 |
 | about/tea-tray, banners/menu | 1720875733075-fd8494df7908 |
 | about/dum-tea-pour | 1761483281417-778013dc0177 |
-| about/filter-coffee-davara-set | 1738986589434-44bff14c0e80 |
+| about/filter-coffee-davara-set, hero/hero-filter-coffee-circle | 1738986589434-44bff14c0e80 |
 | banners/order | 1638204378637-2cdf85857f7b |
 | banners/about | 1453614512568-c4024d13c247 |
 | banners/stores | 1554118811-1e0d58224f24 |
