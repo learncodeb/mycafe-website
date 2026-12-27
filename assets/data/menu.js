@@ -33,7 +33,7 @@ window.HAPPYTEA_MENU = {
 
   items: [
     /* ---------- DUM TEA (signature) ---------- */
-    { name: "Classic Dum Tea", category: "dumtea", price: null, featured: true,
+    { name: "Happy Tea", category: "dumtea", price: null, featured: true,
       description: "Our signature tea – slow-brewed on dum with milk for a rich, full-bodied cup.",
       image: "assets/images/products/dum-tea.jpg", alt: "Glass of Happy Tea dum tea on a blue table, with the green Happy Tea wall behind" },
     { name: "Masala Dum Tea", category: "dumtea", price: null, featured: true,
