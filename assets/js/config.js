@@ -60,15 +60,15 @@ window.HAPPYTEA_CONFIG = {
   franchise: {
     revenueShareMin: 9,
     revenueShareMax: 9,
-    exampleDailySales: [10000, 15000, 20000, 25000],
-    sliderMin: 10000,
+    exampleDailySales: [15000, 20000, 25000, 30000],
+    sliderMin: 15000,
     sliderMax: 30000,
     sliderStep: 500,
-    sliderStart: 10000,
+    sliderStart: 15000,
     daysPerMonth: 30,
     /* Example investment used for the ROI and payback figures (₹). */
-    exampleInvestment: 1800000,
-    exampleInvestmentLabel: "₹18 lakh"
+    exampleInvestment: 1500000,
+    exampleInvestmentLabel: "₹15 lakh"
   },
 
   /* FORMS – see README → "Activating the forms".

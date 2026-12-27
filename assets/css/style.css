@@ -858,3 +858,4 @@ body.nav-open { overflow: hidden; }
   .juice-callout p { font-size: .95rem; }
   .juice-points li { padding: .35rem .8rem; font-size: .85rem; }
 }
+.key-figures dd small { display: block; margin-top: .3rem; font-family: var(--font-body); font-size: .8rem; line-height: 1.4; color: var(--muted); }
