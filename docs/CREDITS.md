@@ -30,6 +30,9 @@ The Unsplash photos are illustrative stock images and do not show actual Happy T
 | products/donuts | 1551024601-bec78aea704b |
 | products/hot-chocolate | 1637572815755-c4b80092dce1 |
 | products/korean-bun | 1646544195611-d53d8d334ee4 |
+| products/bun-butter-jam | 1628838032841-bba33793222b |
+| products/maggi-masala-noodles | 1749409247614-ed616a5bf223 |
+| products/grilled-sandwich | 1528736235302-52922df5c122 |
 | products/rose-milk | 1692620609860-be6717812f71 |
 | products/hazelnut-coffee | 1561882468-9110e03e0f78 |
 | products/hibiscus-tea | 1563636680-28d36aeb83a4 |
@@ -60,7 +63,6 @@ These samples are small (about 460–515 px wide), so the square crops are only 
 | brand/og-image.jpg, gallery/happy-tea-cup.jpg, hero/hero-happy-tea-cup.jpg (portrait crop used as the homepage hero image), products/happy-tea-cup.jpg (square crop for the Happy Tea menu item) | Happy Tea branded cup artwork (Washermanpet listing) |
 | gallery/neon-logo.jpg, gallery/snack-counter.jpg, gallery/menu-board.jpg | Washermanpet listing |
 | gallery/every-drop.jpg, gallery/good-things.jpg | Egmore listing |
-| products/bun-butter-jam.jpg, products/maggi.jpg, products/sandwich.jpg | Washermanpet listing. **These look like customer photos posted with Google reviews.** Ask the reviewer for permission, or replace them with your own photos. |
 
 All of these show the real outlets and products. They were cropped so that no customers appear. **Before launch, confirm the photos were taken by Happy Tea** (owner uploads). If a customer took them, ask that person for permission or replace them with your own photos.
 
