@@ -56,9 +56,9 @@ window.HAPPYTEA_MENU = {
     { name: "Irish Filter Coffee", category: "filter", price: null, featured: false,
       description: "Piping-hot filter coffee with a rich, creamy Irish-style twist, topped with cream.",
       image: "assets/images/products/irish-filter-coffee.webp", alt: "Tall glass of hot dark coffee topped with whipped cream and star anise" },
-    { name: "Hazelnut Coffee", category: "filter", price: null, featured: false,
-      description: "Smooth coffee and milk with a sweet, nutty hazelnut flavour.",
-      image: "assets/images/products/hazelnut-coffee.webp", alt: "Glass cup of milky coffee with latte art on a saucer" },
+    { name: "Hazelnut Filter Coffee", category: "filter", price: null, featured: false,
+      description: "Frothy filter coffee brewed with a warm, nutty hazelnut flavour – served hot in a traditional davara.",
+      image: "assets/images/products/hazelnut-filter-coffee.jpg", alt: "Frothy filter coffee in a brass tumbler and davara, with a round inset of hazelnuts" },
 
     /* ---------- HERBAL TEA ---------- */
     { name: "Green Tea", category: "herbal", price: null, featured: false,

@@ -32,7 +32,7 @@ The Unsplash photos are illustrative stock images and do not show actual Happy T
 | products/grilled-sandwich | 1528736235302-52922df5c122 |
 | products/rose-milk | 1692620609860-be6717812f71 |
 | products/irish-filter-coffee | 1730190982116-3ea978e9f42a |
-| products/hazelnut-coffee | 1561882468-9110e03e0f78 |
+| products/hazelnut-filter-coffee (combined image: filter coffee photo with a round inset of hazelnuts) | 1758387941825-a6ecaec9c14d (filter coffee), 1682604230181-350d3a2a0a8a (hazelnuts) |
 | products/hibiscus-tea | 1563636680-28d36aeb83a4 |
 | products/pineapple-tea-hot | 1712056407267-1a38c7024a8f |
 | products/sulaimani-tea | 1643067077447-78239a403a18 |
