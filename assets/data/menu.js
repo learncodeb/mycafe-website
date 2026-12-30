@@ -58,7 +58,7 @@ window.HAPPYTEA_MENU = {
       image: "assets/images/products/irish-filter-coffee.webp", alt: "Tall glass of hot dark coffee topped with whipped cream and star anise" },
     { name: "Hazelnut Filter Coffee", category: "filter", price: null, featured: false,
       description: "Frothy filter coffee brewed with a warm, nutty hazelnut flavour – served hot in a traditional davara.",
-      image: "assets/images/products/hazelnut-filter-coffee.jpg", alt: "Frothy filter coffee in a brass tumbler and davara, with a round inset of hazelnuts" },
+      image: "assets/images/products/hazelnut-filter-coffee-brass.jpg", alt: "Frothy filter coffee in an engraved brass tumbler and davara set, with a round inset of hazelnuts" },
 
     /* ---------- HERBAL TEA ---------- */
     { name: "Green Tea", category: "herbal", price: null, featured: false,
