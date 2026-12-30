@@ -14,7 +14,7 @@ window.HAPPYTEA_CONFIG = {
 
   brand: {
     name: "Happy Tea",
-    tagline: "Sip Smile and Repeat",
+    tagline: "Sip Smile Repeat",
     city: "Chennai, Tamil Nadu, India"
   },
 
