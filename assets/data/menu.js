@@ -25,7 +25,7 @@ window.HAPPYTEA_MENU = {
     { id: "dumtea",    name: "Tea" },
     { id: "filter",    name: "Filter Coffee" },
     { id: "herbal",    name: "Herbal Tea" },
-    { id: "fruittea",  name: "Fruit Tea" },
+    { id: "fruittea",  name: "Natural Fruit Tea" },
     /* Hidden for now. To show the juices again, delete  hidden: true  below,
        and remove the word  hidden  from the juice box in menu.html. */
     { id: "juices",    name: "Cold-Pressed Juices", hidden: true },
