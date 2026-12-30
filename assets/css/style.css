@@ -218,6 +218,8 @@ body.nav-open { overflow: hidden; }
   color: var(--blue); margin-bottom: 1rem;
 }
 .hero .lead { max-width: 540px; margin-bottom: 2rem; }
+.hero-claim { display: inline-flex; align-items: center; gap: .5rem; margin: -.8rem 0 1.8rem; padding: .5rem 1rem; border-radius: 999px; background: var(--light-blue); border: 1px solid #CFE2F3; color: var(--navy); font-weight: 700; font-size: 1rem; }
+.hero-claim span { color: #E0A100; }
 .hero-visual { position: relative; max-width: 520px; margin-inline: auto; width: 100%; }
 .hero-img-main {
   border-radius: 240px 240px var(--radius-lg) var(--radius-lg);
