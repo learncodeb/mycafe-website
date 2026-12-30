@@ -316,6 +316,7 @@ body.nav-open { overflow: hidden; }
 .signature-body { padding: 1.75rem 2rem 2rem; border-top: 4px solid var(--blue); flex: 1; display: flex; flex-direction: column; align-items: flex-start; }
 .signature-body h3 { font-size: 1.7rem; margin-bottom: .4rem; }
 .signature-body p { color: var(--muted); flex: 1; }
+.signature-body p.signature-claim { flex: 0 0 auto; margin: 0 0 .75rem; font-family: var(--font-display); font-style: italic; font-size: 1.2rem; line-height: 1.35; color: var(--blue); }
 
 /* ---------- 10. Products ---------- */
 .product-grid { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
