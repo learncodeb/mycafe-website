@@ -23,7 +23,7 @@ window.HAPPYTEA_MENU = {
 
   categories: [
     { id: "dumtea",    name: "Tea" },
-    { id: "filter",    name: "Filter Coffee" },
+    { id: "filter",    name: "Coffee" },
     { id: "herbal",    name: "Herbal Tea" },
     { id: "fruittea",  name: "Natural Fruit Tea" },
     /* Hidden for now. To show the juices again, delete  hidden: true  below,
@@ -49,10 +49,16 @@ window.HAPPYTEA_MENU = {
       description: "Fragrant cardamom and slow-brewed tea, a timeless favourite.",
       image: "assets/images/products/elaichi-dum-tea-chai.webp", alt: "Mug of milky cardamom tea with green cardamom pods beside it" },
 
-    /* ---------- FILTER COFFEE (signature) ---------- */
+    /* ---------- COFFEE (filter coffee is a signature) ---------- */
     { name: "Pure Filter Coffee", category: "filter", price: null, featured: true,
       description: "Traditional decoction with hot frothy milk, served in a davara and tumbler.",
       image: "assets/images/products/filter-coffee.jpg", alt: "Steel filter coffee tumbler and davara with frothy coffee and coffee beans" },
+    { name: "Irish Filter Coffee", category: "filter", price: null, featured: false,
+      description: "Our filter coffee with a rich, creamy Irish-style twist, topped with cream.",
+      image: "assets/images/products/irish-filter-coffee.webp", alt: "Tall glass of dark coffee topped with whipped cream and star anise" },
+    { name: "Hazelnut Coffee", category: "filter", price: null, featured: false,
+      description: "Smooth coffee and milk with a sweet, nutty hazelnut flavour.",
+      image: "assets/images/products/hazelnut-coffee.webp", alt: "Glass cup of milky coffee with latte art on a saucer" },
 
     /* ---------- HERBAL TEA ---------- */
     { name: "Green Tea", category: "herbal", price: null, featured: false,
@@ -90,9 +96,6 @@ window.HAPPYTEA_MENU = {
     { name: "Hot Chocolate", category: "beverages", price: null, featured: false,
       description: "Rich, creamy hot chocolate – a cosy treat for any time of day.",
       image: "assets/images/products/hot-chocolate-pour.webp", alt: "Hot chocolate being poured into a cup, dusted with cocoa, with chocolate pieces beside it" },
-    { name: "Hazelnut Coffee", category: "beverages", price: null, featured: false,
-      description: "Smooth coffee and milk with a sweet, nutty hazelnut flavour.",
-      image: "assets/images/products/hazelnut-coffee.webp", alt: "Glass cup of milky coffee with latte art on a saucer" },
     { name: "Rose Milk", category: "beverages", price: null, featured: false,
       description: "Chilled milk with fragrant rose syrup – sweet, floral and refreshing.",
       image: "assets/images/products/rose-milk.webp", alt: "Pink rose milk topped with rose petals and chopped pistachios" },
