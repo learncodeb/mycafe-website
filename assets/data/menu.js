@@ -69,6 +69,9 @@ window.HAPPYTEA_MENU = {
     { name: "Pineapple Tea", category: "herbal", price: null, featured: false,
       description: "A warm, soothing cup of hot tea with the bright, tropical taste of pineapple.",
       image: "assets/images/products/pineapple-tea-hot.webp", alt: "Glass of hot golden tea with fruit pieces and fresh mint" },
+    { name: "Natural Fruit Tea", category: "herbal", price: null, featured: false,
+      description: "Brewed with real fruit pieces for a naturally fruity, aromatic cup.",
+      image: "assets/images/products/natural-fruit-tea.webp", alt: "Glass teapot of fruit tea filled with orange slices, berries, mint and rosemary" },
 
     /* ---------- COLD-PRESSED JUICES ----------
        Only fruit: no added sugar, no essence. */
