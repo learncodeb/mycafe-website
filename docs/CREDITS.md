@@ -23,8 +23,6 @@ The Unsplash photos are illustrative stock images and do not show actual Happy T
 | about/cafe-garden | 1600093463592-8e36ae95ef56 |
 | products/ginger-dum-tea-chai | 1708782340355-5402aaf57201 |
 | products/elaichi-dum-tea-chai | 1648192312898-838f9b322f47 |
-| products/strong-filter-coffee | 1757918391899-1341f7b285fb |
-| products/lemon-iced-tea | 1556679343-c7306c1976bc |
 | products/cookies | 1558961363-fa8fdf82db35 |
 | products/brownie | 1606313564200-e75d5e30476c |
 | products/donuts | 1551024601-bec78aea704b |
@@ -36,6 +34,8 @@ The Unsplash photos are illustrative stock images and do not show actual Happy T
 | products/hazelnut-coffee | 1561882468-9110e03e0f78 |
 | products/hibiscus-tea | 1563636680-28d36aeb83a4 |
 | products/pineapple-tea-hot | 1712056407267-1a38c7024a8f |
+| products/sulaimani-tea | 1643067077447-78239a403a18 |
+| products/grape-tea | 1705137462117-cc329d0f0455 |
 | products/avaaram-poo-tea-glass (combined image: tea photo with a round inset of the flower photo) | 1605540443725-7e216f615d9f (tea), 1715500923915-af59cdeeb076 (avaaram flowers) |
 | products/grape-juice | 1741772233769-4672654b297e |
 | products/pineapple-juice | 1705246535138-953e01125cb0 |

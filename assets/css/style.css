@@ -149,7 +149,7 @@ ul { padding-left: 1.2em; }
 .brand img { width: 44px; height: 44px; }
 .brand-text { display: flex; flex-direction: column; line-height: 1.1; }
 .brand-name { font-family: var(--font-display); font-size: 1.45rem; font-weight: 700; color: var(--navy); }
-.brand-tag { font-size: .68rem; letter-spacing: .14em; text-transform: uppercase; color: #1E7B3A; font-weight: 700; }
+.brand-tag { font-size: .68rem; letter-spacing: .14em; text-transform: uppercase; color: #166330; font-weight: 700; }
 
 .nav-toggle {
   display: inline-flex; align-items: center; justify-content: center;
@@ -629,7 +629,7 @@ body.nav-open { overflow: hidden; }
 @media (min-width: 700px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
 @media (min-width: 1000px) { .footer-grid { grid-template-columns: 1.5fr 1fr 1fr 1.2fr; } }
 .site-footer .brand-name { color: var(--white); }
-.site-footer .brand-tag { color: #7DD99A; }
+.site-footer .brand-tag { color: #5CC77E; }
 .footer-about { margin: 1.1rem 0 1.4rem; max-width: 320px; }
 .footer-links { list-style: none; padding: 0; margin: 0; display: grid; gap: .55rem; }
 .site-footer a { color: rgba(255,255,255,.85); text-decoration: none; }

@@ -50,12 +50,9 @@ window.HAPPYTEA_MENU = {
       image: "assets/images/products/elaichi-dum-tea-chai.webp", alt: "Mug of milky cardamom tea with green cardamom pods beside it" },
 
     /* ---------- FILTER COFFEE (signature) ---------- */
-    { name: "Classic Filter Coffee", category: "filter", price: null, featured: true,
+    { name: "Pure Filter Coffee", category: "filter", price: null, featured: true,
       description: "Traditional decoction with hot frothy milk, served in a davara and tumbler.",
       image: "assets/images/products/filter-coffee.jpg", alt: "Steel filter coffee tumbler and davara with frothy coffee and coffee beans" },
-    { name: "Strong Filter Coffee", category: "filter", price: null, featured: true,
-      description: "Extra decoction, less milk – for those who like it bold.",
-      image: "assets/images/products/strong-filter-coffee.webp", alt: "Steel tumbler of frothy filter coffee" },
 
     /* ---------- HERBAL TEA ---------- */
     { name: "Green Tea", category: "herbal", price: null, featured: false,
@@ -67,9 +64,15 @@ window.HAPPYTEA_MENU = {
     { name: "Hibiscus Tea", category: "herbal", price: null, featured: false,
       description: "Ruby-red tea brewed from hibiscus petals – tangy, floral and refreshing.",
       image: "assets/images/products/hibiscus-tea.webp", alt: "Cup of ruby-red hibiscus tea surrounded by dried hibiscus petals" },
+    { name: "Sulaimani Tea", category: "herbal", price: null, featured: false,
+      description: "Light, golden black tea with a hint of spice and a squeeze of lime – served without milk, bright and warming.",
+      image: "assets/images/products/sulaimani-tea.webp", alt: "Cup of black tea with star anise, surrounded by cinnamon, ginger, dried orange, lime and cardamom" },
     { name: "Pineapple Tea", category: "fruittea", price: null, featured: false,
       description: "A warm, soothing cup of hot tea with the bright, tropical taste of pineapple.",
       image: "assets/images/products/pineapple-tea-hot.webp", alt: "Glass of hot golden tea with fruit pieces and fresh mint" },
+    { name: "Grape Tea", category: "fruittea", price: null, featured: false,
+      description: "A warm cup of tea with the rich, sweet taste of grapes.",
+      image: "assets/images/products/grape-tea.webp", alt: "Cup of dark tea on a vine leaf with a bunch of black grapes" },
 
     /* ---------- COLD-PRESSED JUICES ----------
        Only fruit: no added sugar, no essence. */
@@ -93,9 +96,6 @@ window.HAPPYTEA_MENU = {
     { name: "Rose Milk", category: "beverages", price: null, featured: false,
       description: "Chilled milk with fragrant rose syrup – sweet, floral and refreshing.",
       image: "assets/images/products/rose-milk.webp", alt: "Pink rose milk topped with rose petals and chopped pistachios" },
-    { name: "Lemon Iced Tea", category: "beverages", price: null, featured: false,
-      description: "Chilled brewed tea with a squeeze of fresh lemon.",
-      image: "assets/images/products/lemon-iced-tea.webp", alt: "Glass of iced tea with lime slices" },
 
     /* ---------- SNACKS ---------- */
     { name: "Bun Butter Jam", category: "snacks", price: null, featured: true,
