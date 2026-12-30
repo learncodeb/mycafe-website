@@ -12,7 +12,7 @@ A fast, mobile-first static website built with plain **HTML5, CSS3 and JavaScrip
 
 | Page | File | What it does |
 |---|---|---|
-| Home | `index.html` | Hero, brand intro, featured products, signature dum tea and filter coffee, ordering band, outlets, franchise banner |
+| Home | `index.html` | Hero, brand intro, featured products, signature tea and filter coffee, ordering band, outlets, franchise banner |
 | About Us | `about.html` | Story, vision and mission, brand philosophy, quality and service standards |
 | Menu | `menu.html` | Products with category filters and search, loaded from `assets/data/menu.js` |
 | Store Locations | `stores.html` | Store locator with search, city filter, Google Maps, directions, Swiggy and Zomato buttons |

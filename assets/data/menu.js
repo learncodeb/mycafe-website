@@ -13,7 +13,7 @@
    • featured  – true shows the item in "Featured favourites" on the
                  homepage (the first 6 featured items are shown).
 
-   Happy Tea's signatures are DUM TEA and FILTER COFFEE – they are listed
+   Happy Tea's signatures are TEA and FILTER COFFEE – they are listed
    first. Photos are stock photographs for illustration – replace them
    with photos of your own products when available.
    Prices are intentionally left as null until you add real prices.
@@ -22,7 +22,7 @@
 window.HAPPYTEA_MENU = {
 
   categories: [
-    { id: "dumtea",    name: "Dum Tea" },
+    { id: "dumtea",    name: "Tea" },
     { id: "filter",    name: "Filter Coffee" },
     { id: "herbal",    name: "Herbal Tea" },
     /* Hidden for now. To show the juices again, delete  hidden: true  below,
@@ -34,17 +34,17 @@ window.HAPPYTEA_MENU = {
   ],
 
   items: [
-    /* ---------- DUM TEA (signature) ---------- */
+    /* ---------- TEA (signature) ---------- */
     { name: "Happy Tea", category: "dumtea", price: null, featured: true,
-      description: "Our signature tea – slow-brewed on dum with milk for a rich, full-bodied cup.",
+      description: "Our signature tea – slow-brewed with milk for a rich, full-bodied cup.",
       image: "assets/images/products/happy-tea-cup.jpg", alt: "Blue Happy Tea cup with tea splashing out of the top" },
-    { name: "Masala Dum Tea", category: "dumtea", price: null, featured: true,
-      description: "Dum tea brewed with warming spices for a bold, aromatic kick.",
+    { name: "Masala Tea", category: "dumtea", price: null, featured: true,
+      description: "Our tea brewed with warming spices for a bold, aromatic kick.",
       image: "assets/images/products/masala-dum-tea.jpg", alt: "Glass cup of masala tea with cinnamon sticks and cardamom pods" },
-    { name: "Ginger Dum Tea", category: "dumtea", price: null, featured: false,
-      description: "Fresh ginger brewed into our dum tea – warming and refreshing.",
+    { name: "Ginger Tea", category: "dumtea", price: null, featured: false,
+      description: "Fresh ginger brewed into our tea – warming and refreshing.",
       image: "assets/images/products/ginger-dum-tea-chai.webp", alt: "Glasses of milky ginger tea with sliced ginger, star anise and cardamom" },
-    { name: "Elaichi Dum Tea", category: "dumtea", price: null, featured: false,
+    { name: "Elaichi Tea", category: "dumtea", price: null, featured: false,
       description: "Fragrant cardamom and slow-brewed tea, a timeless favourite.",
       image: "assets/images/products/elaichi-dum-tea-chai.webp", alt: "Mug of milky cardamom tea with green cardamom pods beside it" },
 
