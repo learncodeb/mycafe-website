@@ -30,7 +30,7 @@ window.HAPPYTEA_CONFIG = {
     phone: "+919884254446",
     /* Phone as it should be displayed, e.g. "+91 98765 43210" */
     phoneDisplay: "098842 54446",
-    email: "",
+    email: "madhankumar@happytea.co.in",
     /* WhatsApp number: digits only, with country code, no "+" – e.g. "919876543210" */
     whatsapp: "",
     whatsappMessage: "Hello Happy Tea! I have a question.",
