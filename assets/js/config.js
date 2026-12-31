@@ -35,11 +35,11 @@ window.HAPPYTEA_CONFIG = {
     whatsapp: "",
     whatsappMessage: "Hello Happy Tea! I have a question.",
     /* Head-office / main business address (one line) */
-    address: "",
+    address: "25, Gollavar Agraharam Rd (opp. ICICI Bank), Kanniyappan Colony, Sanjeevarayanpet, Washermanpet, Chennai, Tamil Nadu 600021",
     /* Opening hours text for the contact page, e.g. "Mon–Sun: 7:00 AM – 11:00 PM" */
     hours: "7:00 AM – 9:30 PM, all days (both outlets)",
     /* What Google Maps should search for (used for the contact-page map) */
-    mapsQuery: "Chennai, Tamil Nadu"
+    mapsQuery: "Happy Tea, 25 Gollavar Agraharam Rd, Washermanpet, Chennai 600021"
   },
 
   /* Full profile URLs. Leave empty to hide that icon. */

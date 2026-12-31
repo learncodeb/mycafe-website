@@ -128,14 +128,14 @@
         el.textContent = CONTACT.hours;
         break;
       case "maps":
-        el.href = mapsSearch(CONTACT.address || CONTACT.mapsQuery || "Chennai");
+        el.href = mapsSearch(CONTACT.mapsQuery || CONTACT.address || "Chennai");
         el.target = "_blank"; el.rel = "noopener";
         break;
     }
   });
 
   var contactMap = $("#contact-map");
-  if (contactMap) contactMap.src = mapsEmbed(CONTACT.address || CONTACT.mapsQuery || "Chennai, Tamil Nadu");
+  if (contactMap) contactMap.src = mapsEmbed(CONTACT.mapsQuery || CONTACT.address || "Chennai, Tamil Nadu");
 
   /* ---------- social links ---------- */
   $all("[data-social-list]").forEach(function (list) {
