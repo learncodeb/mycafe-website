@@ -3,3 +3,5 @@ Thumbs.db
 desktop.ini
 .vscode/
 *.log
+# Owner's original source files (not published on the site)
+assets/images/own_images/
