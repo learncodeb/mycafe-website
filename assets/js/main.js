@@ -114,7 +114,8 @@
         if (!keepText) el.textContent = CONTACT.email;
         break;
       case "whatsapp":
-        if (!CONTACT.whatsapp) return setPlaceholder(el, "[WhatsApp number – to be added]");
+        /* No WhatsApp number yet: hide the whole line (it reappears once a number is set in config.js). */
+        if (!CONTACT.whatsapp) { var waItem = el.closest("li") || el; waItem.parentNode.removeChild(waItem); return; }
         el.href = whatsappUrl(CONTACT.whatsapp, CONTACT.whatsappMessage);
         el.target = "_blank"; el.rel = "noopener";
         if (!keepText) el.textContent = "+" + String(CONTACT.whatsapp).replace(/\D/g, "");
@@ -147,7 +148,12 @@
       html += '<li><a href="' + esc(url) + '" target="_blank" rel="noopener" aria-label="Happy Tea on ' + SOCIAL_ICONS[k].label + '">' + SOCIAL_ICONS[k].svg + "</a></li>";
     });
     if (html) { list.innerHTML = html; }
-    else { list.outerHTML = '<p class="social-empty">[Social media links – to be added]</p>'; }
+    else {
+      /* No social links yet: hide the list and its "Follow" heading (they reappear once links are set in config.js). */
+      var prev = list.previousElementSibling;
+      if (prev && /^H[2-6]$/.test(prev.tagName)) prev.parentNode.removeChild(prev);
+      list.parentNode.removeChild(list);
+    }
   });
 
   /* ---------- floating WhatsApp button ---------- */
@@ -162,7 +168,7 @@
   }
 
   /* ---------- footer year ---------- */
-  $all("[data-year]").forEach(function (el) { el.textContent = new Date().getFullYear(); });
+  $all("[data-year]").forEach(function (el) { el.textContent = Math.max(2027, new Date().getFullYear()); });
 
   /* ---------- menu / products ---------- */
   /* Categories or items marked hidden: true in menu.js are left out everywhere. */
