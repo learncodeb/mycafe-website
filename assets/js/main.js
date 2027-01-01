@@ -492,13 +492,6 @@
   function formReady() {
     return !!((CONFIG.forms || {}).endpoint && formKeys().length);
   }
-  function contactFallbackText() {
-    var bits = [];
-    if (CONTACT.phone) bits.push("call us on " + (CONTACT.phoneDisplay || CONTACT.phone));
-    if (CONTACT.email) bits.push("email " + CONTACT.email);
-    if (CONTACT.whatsapp) bits.push("message us on WhatsApp");
-    return bits.length ? " Meanwhile, please " + bits.join(", or ") + "." : "";
-  }
   function showStatus(el, type, msg) {
     el.className = "form-status is-visible is-" + type;
     el.textContent = msg;
@@ -514,7 +507,7 @@
 
       if (!formReady()) {
         showStatus(status, "info",
-          "Online enquiries are not switched on yet, so this message has not been sent." + contactFallbackText());
+          "Sorry, your enquiry has not been sent. Online enquiries are not switched on yet.");
         return;
       }
 
@@ -556,7 +549,7 @@
           }
         })
         .catch(function () {
-          showStatus(status, "error", "Sorry, your enquiry could not be sent right now. Please try again in a moment." + contactFallbackText());
+          showStatus(status, "error", "Sorry, your enquiry could not be sent. Please try again in a moment.");
         })
         .then(function () {
           submit.classList.remove("is-loading");

@@ -128,7 +128,7 @@ Every enquiry is sent to **each** inbox listed in `forms.accessKeys` (currently 
 
 An enquiry counts as sent if at least one inbox receives it.
 
-**Until the key is added**, the forms do not pretend to work. Visitors see: *"Online enquiries are not switched on yet, so this message has not been sent."* The message also gives your phone, email or WhatsApp number once those are filled in.
+**Until the key is added**, the forms do not pretend to work. Visitors see: *"Sorry, your enquiry has not been sent. Online enquiries are not switched on yet."* The form messages only say whether the enquiry was sent; they never show your email addresses.
 
 Spam protection: each form has a hidden "honeypot" field. Web3Forms also offers optional hCaptcha.
 
