@@ -83,8 +83,8 @@ window.HAPPYTEA_CONFIG = {
   forms: {
     endpoint: "https://api.web3forms.com/submit",
     accessKeys: [
-      "YOUR_WEB3FORMS_KEY_FOR_MADHANKUMAR",   // madhankumar@happytea.co.in
-      "YOUR_WEB3FORMS_KEY_FOR_BOOBALAN"       // boobalana85@gmail.com
+      "b2709670-029e-4e6c-9fd8-5b051f275c98",   // madhankumar@happytea.co.in
+      "6fa5a087-9f75-4209-8d56-69143b6384bd"    // boobalana85@gmail.com
     ]
   }
 };
