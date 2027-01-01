@@ -481,9 +481,16 @@
     }
   }
   /* ---------- forms ---------- */
-  function formReady() {
+  /* Every real access key in config.js (each key delivers to its own inbox). */
+  function formKeys() {
     var f = CONFIG.forms || {};
-    return f.endpoint && f.accessKey && f.accessKey.indexOf("YOUR_") !== 0;
+    var list = [].concat(f.accessKeys || [], f.accessKey || []);
+    return list.filter(function (k, i) {
+      return typeof k === "string" && k.trim() && k.indexOf("YOUR_") !== 0 && list.indexOf(k) === i;
+    });
+  }
+  function formReady() {
+    return !!((CONFIG.forms || {}).endpoint && formKeys().length);
   }
   function contactFallbackText() {
     var bits = [];
@@ -515,7 +522,7 @@
       new FormData(form).forEach(function (v, k) { data[k] = v; });
       if (data.botcheck) return; // spam bot filled the hidden field
       delete data.botcheck;
-      data.access_key = CONFIG.forms.accessKey;
+
       data.subject = form.getAttribute("data-subject") || "New enquiry – Happy Tea website";
       data.from_name = "Happy Tea Website";
       if (data.email) data.replyto = data.email;
@@ -524,18 +531,28 @@
       submit.setAttribute("aria-busy", "true");
       showStatus(status, "info", "Sending your enquiry…");
 
-      fetch(CONFIG.forms.endpoint, {
-        method: "POST",
-        headers: { "Content-Type": "application/json", "Accept": "application/json" },
-        body: JSON.stringify(data)
-      })
-        .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, body: j }; }); })
-        .then(function (res) {
-          if (res.ok && res.body && res.body.success !== false) {
+      /* Send the same enquiry once per access key, so it reaches every inbox.
+         It counts as sent if at least one inbox received it. */
+      function sendTo(key) {
+        var payload = {};
+        Object.keys(data).forEach(function (k) { payload[k] = data[k]; });
+        payload.access_key = key;
+        return fetch(CONFIG.forms.endpoint, {
+          method: "POST",
+          headers: { "Content-Type": "application/json", "Accept": "application/json" },
+          body: JSON.stringify(payload)
+        })
+          .then(function (r) { return r.json().then(function (j) { return r.ok && j && j.success !== false; }); })
+          .catch(function () { return false; });
+      }
+
+      Promise.all(formKeys().map(sendTo))
+        .then(function (results) {
+          if (results.indexOf(true) !== -1) {
             showStatus(status, "success", "Thank you! Your enquiry has been sent. Our team will get back to you soon.");
             form.reset();
           } else {
-            throw new Error((res.body && res.body.message) || "Submission failed");
+            throw new Error("Submission failed");
           }
         })
         .catch(function () {

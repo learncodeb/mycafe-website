@@ -63,7 +63,7 @@ The site never shows invented business information. Anything not yet supplied ap
 |---|---|---|
 | 1 | Phone, email, WhatsApp, address, hours | `assets/js/config.js` → `contact` |
 | 2 | Instagram, Facebook and other social links | `assets/js/config.js` → `social` (empty ones stay hidden) |
-| 3 | Form access key | `assets/js/config.js` → `forms.accessKey` (see section 6) |
+| 3 | Form access keys (one per inbox) | `assets/js/config.js` → `forms.accessKeys` (see section 6) |
 | 4 | Outlets: Egmore and Washermanpet are filled in from Google Maps. Still missing: the Egmore phone number, the Washermanpet Swiggy link and both Zomato links | `assets/data/stores.js` |
 | 5 | Real menu: names, descriptions, **prices**, photos | `assets/data/menu.js` |
 | 6 | Brand story ("Our journey") is written from confirmed facts only. If you like, add the founding year, founder names and first outlet, and check the Google rating figures now and then | `about.html` → "Our journey" |
@@ -119,10 +119,14 @@ Commit the change to GitHub, either in the browser or with GitHub Desktop. Cloud
 
 There are two forms: franchise and contact. They send enquiries to your email through **[Web3Forms](https://web3forms.com)**. Web3Forms has a free plan, needs no server and requires no account password. Check their site for the current free-plan monthly submission limit.
 
+Every enquiry is sent to **each** inbox listed in `forms.accessKeys` (currently madhankumar@happytea.co.in and boobalana85@gmail.com). Each inbox needs its own free access key.
+
 1. Go to <https://web3forms.com> and enter the email address that should receive enquiries.
-2. Web3Forms emails you an **Access Key**.
-3. In `assets/js/config.js`, replace `YOUR_WEB3FORMS_ACCESS_KEY` with that key.
-4. Publish the change, then submit each form once on the live site to test it.
+2. Web3Forms emails you an **Access Key** for that address.
+3. In `assets/js/config.js`, under `forms.accessKeys`, replace the placeholder next to that address with its key. Repeat for each address. To add another inbox, add another line with its key.
+4. Publish the change, then submit each form once on the live site to test it. Every listed inbox should receive the enquiry.
+
+An enquiry counts as sent if at least one inbox receives it.
 
 **Until the key is added**, the forms do not pretend to work. Visitors see: *"Online enquiries are not switched on yet, so this message has not been sent."* The message also gives your phone, email or WhatsApp number once those are filled in.
 

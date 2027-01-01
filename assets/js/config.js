@@ -72,13 +72,19 @@ window.HAPPYTEA_CONFIG = {
   },
 
   /* FORMS – see README → "Activating the forms".
+     Every enquiry is sent to EACH inbox listed below (one free
+     Web3Forms access key per email address).
      1. Get a free access key at https://web3forms.com (enter the email
         address that should receive enquiries).
-     2. Paste it below in place of the placeholder text.
-     Until a real key is added, forms will NOT pretend to submit – they
-     show visitors a message pointing them to phone/email/WhatsApp. */
+     2. Paste it below in place of the placeholder text for that address.
+     To add another inbox, add another line with its key.
+     Until at least one real key is added, forms will NOT pretend to
+     submit – they show visitors a message pointing them to phone/email. */
   forms: {
     endpoint: "https://api.web3forms.com/submit",
-    accessKey: "YOUR_WEB3FORMS_ACCESS_KEY"
+    accessKeys: [
+      "YOUR_WEB3FORMS_KEY_FOR_MADHANKUMAR",   // madhankumar@happytea.co.in
+      "YOUR_WEB3FORMS_KEY_FOR_BOOBALAN"       // boobalana85@gmail.com
+    ]
   }
 };
