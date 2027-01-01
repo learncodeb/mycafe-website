@@ -170,24 +170,6 @@
   /* ---------- footer year ---------- */
   $all("[data-year]").forEach(function (el) { el.textContent = Math.max(2027, new Date().getFullYear()); });
 
-  /* ---------- "Last updated" (from assets/js/build-info.js) ---------- */
-  var BUILD = window.HAPPYTEA_BUILD || {};
-  var built = BUILD.time ? new Date(BUILD.time) : null;
-  if (built && !isNaN(built)) {
-    var stamp;
-    try {
-      stamp = built.toLocaleString("en-IN", {
-        timeZone: "Asia/Kolkata", day: "numeric", month: "short", year: "numeric",
-        hour: "numeric", minute: "2-digit", hour12: true
-      }) + " IST";
-    } catch (err) { stamp = built.toUTCString(); }
-    $all("[data-updated]").forEach(function (el) {
-      el.textContent = "Last updated: " + stamp;
-      if (BUILD.commit) el.title = "Version " + BUILD.commit;
-      el.hidden = false;
-    });
-  }
-
   /* ---------- menu / products ---------- */
   /* Categories or items marked hidden: true in menu.js are left out everywhere. */
   var hiddenCat = {};

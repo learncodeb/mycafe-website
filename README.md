@@ -115,12 +115,6 @@ Edit the `:root` block at the top of `assets/css/style.css`.
 ### Publishing a change
 Commit the change to GitHub, either in the browser or with GitHub Desktop. Cloudflare Pages rebuilds automatically, and the change is usually live within a minute or two.
 
-### "Last updated" time in the footer
-Every page's footer shows when the site was last updated, for example *"Last updated: 2 Jan 2027, 12:22 am IST"*. The time comes from `assets/js/build-info.js`, which is written by `tools/build-info.sh`:
-- **Automatically on every commit** made on this computer (a git pre-commit hook runs the script and adds the file to the commit).
-- **Optional, most exact:** in Cloudflare Pages → your project → Settings → Build, set the build command to `bash tools/build-info.sh` (leave the output directory as it is). Cloudflare then stamps the time of the commit that is actually live, and hovering over the footer time shows its short commit ID.
-
-If `build-info.js` has no time, the footer simply hides the line.
 ## 6. Activating the forms (free)
 
 There are two forms: franchise and contact. They send enquiries to your email through **[Web3Forms](https://web3forms.com)**. Web3Forms has a free plan, needs no server and requires no account password. Check their site for the current free-plan monthly submission limit.
